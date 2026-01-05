@@ -1,0 +1,2139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+	<Document>
+		<name>Block_7 (merged block) - AT.kml</name>
+			<Style id="completePose_default">
+				<IconStyle>
+				<color>ffffffff</color>
+					<scale>0.8</scale>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+					</Icon>
+					<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+				</IconStyle>
+				<LabelStyle>
+					<scale>0</scale>
+				</LabelStyle>
+			</Style>
+			<Style id="completePose_hl">
+				<IconStyle>
+				<color>ffffffff</color>
+					<scale>1.2</scale>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+					</Icon>
+					<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+				</IconStyle>
+				<LabelStyle>
+					<scale>1</scale>
+				</LabelStyle>
+			</Style>
+			<StyleMap id="completePose">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#completePose_default</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#completePose_hl</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Style id="positionOnly_default">
+				<IconStyle>
+				<color>ff0000ff</color>
+					<scale>0.8</scale>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+					</Icon>
+					<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+				</IconStyle>
+				<LabelStyle>
+					<scale>0</scale>
+				</LabelStyle>
+			</Style>
+			<Style id="positionOnly_hl">
+				<IconStyle>
+				<color>ff0000ff</color>
+					<scale>1.2</scale>
+					<Icon>
+						<href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href>
+					</Icon>
+					<hotSpot x="0.5" y="0" xunits="fraction" yunits="fraction"/>
+				</IconStyle>
+				<LabelStyle>
+					<scale>1</scale>
+				</LabelStyle>
+			</Style>
+			<StyleMap id="positionOnly">
+				<Pair>
+					<key>normal</key>
+					<styleUrl>#positionOnly_default</styleUrl>
+				</Pair>
+				<Pair>
+					<key>highlight</key>
+					<styleUrl>#positionOnly_hl</styleUrl>
+				</Pair>
+			</StyleMap>
+			<Placemark>
+				<name>DJI_0297.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0297.JPG">C:/Users/18075/Desktop/tiedao/DJI_0297.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.987&deg<br/>Ellipsoid height: 196.366 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.986676,28.1442894,212.9460372</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0298.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0298.JPG">C:/Users/18075/Desktop/tiedao/DJI_0298.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.987&deg<br/>Ellipsoid height: 196.382 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.986676,28.14428927,212.9621821</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0299.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0299.JPG">C:/Users/18075/Desktop/tiedao/DJI_0299.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.987&deg<br/>Ellipsoid height: 196.336 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.986675,28.14429301,212.9158407</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0303.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0303.JPG">C:/Users/18075/Desktop/tiedao/DJI_0303.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1439&deg ; 112.986&deg<br/>Ellipsoid height: 189.368 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864929,28.14390303,205.9581239</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0304.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0304.JPG">C:/Users/18075/Desktop/tiedao/DJI_0304.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1439&deg ; 112.986&deg<br/>Ellipsoid height: 189.315 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864894,28.14390699,205.9048188</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0305.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0305.JPG">C:/Users/18075/Desktop/tiedao/DJI_0305.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.144&deg ; 112.986&deg<br/>Ellipsoid height: 189.189 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864588,28.14396614,205.7788839</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0306.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0306.JPG">C:/Users/18075/Desktop/tiedao/DJI_0306.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.986&deg<br/>Ellipsoid height: 188.847 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864126,28.1440574,205.4367861</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0307.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0307.JPG">C:/Users/18075/Desktop/tiedao/DJI_0307.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.986&deg<br/>Ellipsoid height: 188.396 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863639,28.14414751,204.9858179</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0308.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0308.JPG">C:/Users/18075/Desktop/tiedao/DJI_0308.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.986&deg<br/>Ellipsoid height: 187.907 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863009,28.14425434,204.4973688</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0309.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0309.JPG">C:/Users/18075/Desktop/tiedao/DJI_0309.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.986&deg<br/>Ellipsoid height: 187.509 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.986239,28.14434407,204.0993778</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0310.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0310.JPG">C:/Users/18075/Desktop/tiedao/DJI_0310.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.986&deg<br/>Ellipsoid height: 187.036 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9861475,28.14444448,203.6262967</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0311.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0311.JPG">C:/Users/18075/Desktop/tiedao/DJI_0311.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1445&deg ; 112.986&deg<br/>Ellipsoid height: 186.302 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.98604,28.14453659,202.8922433</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0312.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0312.JPG">C:/Users/18075/Desktop/tiedao/DJI_0312.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.986&deg<br/>Ellipsoid height: 185.873 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9858884,28.1446367,202.4632677</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0313.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0313.JPG">C:/Users/18075/Desktop/tiedao/DJI_0313.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.986&deg<br/>Ellipsoid height: 185.171 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.985726,28.14472974,201.7612811</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0314.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0314.JPG">C:/Users/18075/Desktop/tiedao/DJI_0314.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.986&deg<br/>Ellipsoid height: 184.584 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9855664,28.14479463,201.1740855</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0315.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0315.JPG">C:/Users/18075/Desktop/tiedao/DJI_0315.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.985&deg<br/>Ellipsoid height: 183.888 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9853743,28.14484382,200.477867</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0316.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0316.JPG">C:/Users/18075/Desktop/tiedao/DJI_0316.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.985&deg<br/>Ellipsoid height: 183.22 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9851791,28.14487184,199.8104277</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0317.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0317.JPG">C:/Users/18075/Desktop/tiedao/DJI_0317.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.985&deg<br/>Ellipsoid height: 182.563 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9849783,28.14487962,199.1525774</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0318.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0318.JPG">C:/Users/18075/Desktop/tiedao/DJI_0318.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.985&deg<br/>Ellipsoid height: 181.932 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9847771,28.14485838,198.5218208</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0319.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0319.JPG">C:/Users/18075/Desktop/tiedao/DJI_0319.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.985&deg<br/>Ellipsoid height: 181.328 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845662,28.14480509,197.9178832</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0320.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0320.JPG">C:/Users/18075/Desktop/tiedao/DJI_0320.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.984&deg<br/>Ellipsoid height: 180.773 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9843804,28.14473509,197.372571</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0321.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0321.JPG">C:/Users/18075/Desktop/tiedao/DJI_0321.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.984&deg<br/>Ellipsoid height: 180.316 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9842027,28.14465937,196.9162962</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0322.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0322.JPG">C:/Users/18075/Desktop/tiedao/DJI_0322.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.984&deg<br/>Ellipsoid height: 179.974 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9840432,28.14455571,196.5735115</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0323.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0323.JPG">C:/Users/18075/Desktop/tiedao/DJI_0323.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.984&deg<br/>Ellipsoid height: 179.582 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9839133,28.14441749,196.1817753</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0324.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0324.JPG">C:/Users/18075/Desktop/tiedao/DJI_0324.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.984&deg<br/>Ellipsoid height: 179.405 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9838103,28.14428347,196.0050517</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0325.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0325.JPG">C:/Users/18075/Desktop/tiedao/DJI_0325.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.984&deg<br/>Ellipsoid height: 179.32 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9837095,28.14412845,195.9201402</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0326.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0326.JPG">C:/Users/18075/Desktop/tiedao/DJI_0326.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.144&deg ; 112.984&deg<br/>Ellipsoid height: 179.243 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9836255,28.14397175,195.8427273</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0327.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0327.JPG">C:/Users/18075/Desktop/tiedao/DJI_0327.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1438&deg ; 112.984&deg<br/>Ellipsoid height: 179.301 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9835631,28.14378572,195.9005755</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0328.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0328.JPG">C:/Users/18075/Desktop/tiedao/DJI_0328.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1436&deg ; 112.984&deg<br/>Ellipsoid height: 179.468 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9835462,28.14361167,196.0677882</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0329.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0329.JPG">C:/Users/18075/Desktop/tiedao/DJI_0329.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1434&deg ; 112.984&deg<br/>Ellipsoid height: 179.733 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9835562,28.14343448,196.3328866</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0330.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0330.JPG">C:/Users/18075/Desktop/tiedao/DJI_0330.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.984&deg<br/>Ellipsoid height: 180.165 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9836169,28.14326461,196.7652096</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0331.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0331.JPG">C:/Users/18075/Desktop/tiedao/DJI_0331.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.984&deg<br/>Ellipsoid height: 180.56 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9836853,28.14310023,197.1598307</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0332.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0332.JPG">C:/Users/18075/Desktop/tiedao/DJI_0332.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.143&deg ; 112.984&deg<br/>Ellipsoid height: 181.068 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9837635,28.14295578,197.6675552</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0333.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0333.JPG">C:/Users/18075/Desktop/tiedao/DJI_0333.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1428&deg ; 112.984&deg<br/>Ellipsoid height: 181.632 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9838816,28.14279579,198.2316038</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0334.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0334.JPG">C:/Users/18075/Desktop/tiedao/DJI_0334.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.984&deg<br/>Ellipsoid height: 182.207 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9840073,28.14268709,198.8068054</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0335.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0335.JPG">C:/Users/18075/Desktop/tiedao/DJI_0335.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.984&deg<br/>Ellipsoid height: 182.819 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9841596,28.14257338,199.4193888</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0336.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0336.JPG">C:/Users/18075/Desktop/tiedao/DJI_0336.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.984&deg<br/>Ellipsoid height: 183.445 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9843291,28.14248161,200.0454495</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0337.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0337.JPG">C:/Users/18075/Desktop/tiedao/DJI_0337.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.985&deg<br/>Ellipsoid height: 184.075 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845029,28.14240307,200.664541</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0338.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0338.JPG">C:/Users/18075/Desktop/tiedao/DJI_0338.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1423&deg ; 112.985&deg<br/>Ellipsoid height: 184.752 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.984694,28.14234973,201.3424488</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0339.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0339.JPG">C:/Users/18075/Desktop/tiedao/DJI_0339.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1423&deg ; 112.985&deg<br/>Ellipsoid height: 185.543 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9849209,28.14234362,202.1333581</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0340.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0340.JPG">C:/Users/18075/Desktop/tiedao/DJI_0340.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1423&deg ; 112.985&deg<br/>Ellipsoid height: 186.101 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9851196,28.14234992,202.6905189</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0341.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0341.JPG">C:/Users/18075/Desktop/tiedao/DJI_0341.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.985&deg<br/>Ellipsoid height: 186.597 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9853002,28.14237006,203.1868697</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0342.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0342.JPG">C:/Users/18075/Desktop/tiedao/DJI_0342.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.985&deg<br/>Ellipsoid height: 187.131 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9854945,28.14240749,203.7208284</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0343.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0343.JPG">C:/Users/18075/Desktop/tiedao/DJI_0343.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.986&deg<br/>Ellipsoid height: 187.671 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9856828,28.14249452,204.2611891</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0344.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0344.JPG">C:/Users/18075/Desktop/tiedao/DJI_0344.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.986&deg<br/>Ellipsoid height: 188.081 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9858395,28.14260291,204.6711117</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0345.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0345.JPG">C:/Users/18075/Desktop/tiedao/DJI_0345.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.986&deg<br/>Ellipsoid height: 188.375 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9859794,28.14270243,204.9646002</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0346.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0346.JPG">C:/Users/18075/Desktop/tiedao/DJI_0346.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1428&deg ; 112.986&deg<br/>Ellipsoid height: 188.641 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9861244,28.14282407,205.2307734</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0347.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0347.JPG">C:/Users/18075/Desktop/tiedao/DJI_0347.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.143&deg ; 112.986&deg<br/>Ellipsoid height: 188.816 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862438,28.14298108,205.4056743</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0348.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0348.JPG">C:/Users/18075/Desktop/tiedao/DJI_0348.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.986&deg<br/>Ellipsoid height: 188.91 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863227,28.14312252,205.4997203</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0349.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0349.JPG">C:/Users/18075/Desktop/tiedao/DJI_0349.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.986&deg<br/>Ellipsoid height: 188.921 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863901,28.1432899,205.511003</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0350.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0350.JPG">C:/Users/18075/Desktop/tiedao/DJI_0350.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1435&deg ; 112.986&deg<br/>Ellipsoid height: 188.803 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864346,28.14346348,205.3927653</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0351.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0351.JPG">C:/Users/18075/Desktop/tiedao/DJI_0351.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1436&deg ; 112.986&deg<br/>Ellipsoid height: 188.599 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864512,28.14363677,205.1885348</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0352.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0352.JPG">C:/Users/18075/Desktop/tiedao/DJI_0352.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1438&deg ; 112.986&deg<br/>Ellipsoid height: 188.306 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864402,28.14382921,204.8955802</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0353.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0353.JPG">C:/Users/18075/Desktop/tiedao/DJI_0353.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.144&deg ; 112.986&deg<br/>Ellipsoid height: 188.011 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864155,28.1440063,204.6010282</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0354.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0354.JPG">C:/Users/18075/Desktop/tiedao/DJI_0354.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.986&deg<br/>Ellipsoid height: 187.808 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864029,28.14406169,204.3978343</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0355.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0355.JPG">C:/Users/18075/Desktop/tiedao/DJI_0355.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.986&deg<br/>Ellipsoid height: 187.837 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864033,28.14406201,204.4274879</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0356.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0356.JPG">C:/Users/18075/Desktop/tiedao/DJI_0356.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.985&deg<br/>Ellipsoid height: 191.85 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848907,28.14476952,208.4403237</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0357.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0357.JPG">C:/Users/18075/Desktop/tiedao/DJI_0357.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.985&deg<br/>Ellipsoid height: 191.662 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848882,28.14487016,208.2519553</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0358.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0358.JPG">C:/Users/18075/Desktop/tiedao/DJI_0358.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1451&deg ; 112.985&deg<br/>Ellipsoid height: 191.202 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848676,28.14510369,207.792484</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0359.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0359.JPG">C:/Users/18075/Desktop/tiedao/DJI_0359.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1453&deg ; 112.985&deg<br/>Ellipsoid height: 190.594 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848315,28.14530913,207.1843087</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0360.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0360.JPG">C:/Users/18075/Desktop/tiedao/DJI_0360.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1455&deg ; 112.985&deg<br/>Ellipsoid height: 190.099 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.98477,28.1455206,206.6886262</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0361.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0361.JPG">C:/Users/18075/Desktop/tiedao/DJI_0361.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1457&deg ; 112.985&deg<br/>Ellipsoid height: 189.448 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9846865,28.14571774,206.0382793</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0362.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0362.JPG">C:/Users/18075/Desktop/tiedao/DJI_0362.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1459&deg ; 112.985&deg<br/>Ellipsoid height: 188.93 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845934,28.14589731,205.5201814</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0363.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0363.JPG">C:/Users/18075/Desktop/tiedao/DJI_0363.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1461&deg ; 112.984&deg<br/>Ellipsoid height: 188.427 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844957,28.14606029,205.0265726</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0364.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0364.JPG">C:/Users/18075/Desktop/tiedao/DJI_0364.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1462&deg ; 112.984&deg<br/>Ellipsoid height: 188.103 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844287,28.1461585,204.7030973</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0365.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0365.JPG">C:/Users/18075/Desktop/tiedao/DJI_0365.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1463&deg ; 112.984&deg<br/>Ellipsoid height: 187.56 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9843317,28.14628884,204.1595221</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0366.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0366.JPG">C:/Users/18075/Desktop/tiedao/DJI_0366.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1464&deg ; 112.984&deg<br/>Ellipsoid height: 186.991 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9841974,28.1464297,203.5905586</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0367.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0367.JPG">C:/Users/18075/Desktop/tiedao/DJI_0367.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.984&deg<br/>Ellipsoid height: 186.431 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9839954,28.14655525,203.031322</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0368.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0368.JPG">C:/Users/18075/Desktop/tiedao/DJI_0368.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1467&deg ; 112.984&deg<br/>Ellipsoid height: 185.531 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9837699,28.14667736,202.1308655</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0369.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0369.JPG">C:/Users/18075/Desktop/tiedao/DJI_0369.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1468&deg ; 112.984&deg<br/>Ellipsoid height: 184.656 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9835301,28.14678269,201.25611</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0370.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0370.JPG">C:/Users/18075/Desktop/tiedao/DJI_0370.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1468&deg ; 112.983&deg<br/>Ellipsoid height: 183.711 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9832659,28.14683212,200.3106719</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0371.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0371.JPG">C:/Users/18075/Desktop/tiedao/DJI_0371.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1468&deg ; 112.983&deg<br/>Ellipsoid height: 182.715 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9829782,28.14676629,199.3146122</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0372.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0372.JPG">C:/Users/18075/Desktop/tiedao/DJI_0372.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.983&deg<br/>Ellipsoid height: 182.214 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9827237,28.14663471,198.8142437</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0373.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0373.JPG">C:/Users/18075/Desktop/tiedao/DJI_0373.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.983&deg<br/>Ellipsoid height: 181.916 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9825848,28.14654986,198.5155964</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0374.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0374.JPG">C:/Users/18075/Desktop/tiedao/DJI_0374.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.983&deg<br/>Ellipsoid height: 181.868 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9825614,28.14654711,198.4679102</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0375.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0375.JPG">C:/Users/18075/Desktop/tiedao/DJI_0375.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.983&deg<br/>Ellipsoid height: 181.751 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9825285,28.1465415,198.3512235</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0376.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0376.JPG">C:/Users/18075/Desktop/tiedao/DJI_0376.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.982&deg<br/>Ellipsoid height: 181.676 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9824904,28.14653824,198.2857143</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0377.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0377.JPG">C:/Users/18075/Desktop/tiedao/DJI_0377.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.982&deg<br/>Ellipsoid height: 181.285 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9823825,28.14654674,197.8953733</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0378.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0378.JPG">C:/Users/18075/Desktop/tiedao/DJI_0378.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 180.655 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9822352,28.14662731,197.2653282</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0379.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0379.JPG">C:/Users/18075/Desktop/tiedao/DJI_0379.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1467&deg ; 112.982&deg<br/>Ellipsoid height: 180.312 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9821497,28.14668628,196.9218327</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0380.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0380.JPG">C:/Users/18075/Desktop/tiedao/DJI_0380.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1467&deg ; 112.982&deg<br/>Ellipsoid height: 180.191 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9821084,28.14667016,196.8008011</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0381.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0381.JPG">C:/Users/18075/Desktop/tiedao/DJI_0381.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 180.017 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9820526,28.14664721,196.6266128</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0382.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0382.JPG">C:/Users/18075/Desktop/tiedao/DJI_0382.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 179.863 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9819955,28.14662459,196.4731573</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0383.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0383.JPG">C:/Users/18075/Desktop/tiedao/DJI_0383.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 179.743 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.981936,28.14660372,196.3529759</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0384.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0384.JPG">C:/Users/18075/Desktop/tiedao/DJI_0384.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 179.495 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9818771,28.14658359,196.1045993</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0385.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0385.JPG">C:/Users/18075/Desktop/tiedao/DJI_0385.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 179.289 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.981823,28.14656679,195.8987352</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0386.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0386.JPG">C:/Users/18075/Desktop/tiedao/DJI_0386.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1466&deg ; 112.982&deg<br/>Ellipsoid height: 179.124 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9817713,28.1465507,195.733615</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0387.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0387.JPG">C:/Users/18075/Desktop/tiedao/DJI_0387.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.982&deg<br/>Ellipsoid height: 178.989 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9817286,28.14653633,195.5986504</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0388.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0388.JPG">C:/Users/18075/Desktop/tiedao/DJI_0388.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.982&deg<br/>Ellipsoid height: 178.911 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9816969,28.14652884,195.5213875</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0389.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0389.JPG">C:/Users/18075/Desktop/tiedao/DJI_0389.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1465&deg ; 112.982&deg<br/>Ellipsoid height: 178.521 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9815462,28.14646561,195.1314722</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0390.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0390.JPG">C:/Users/18075/Desktop/tiedao/DJI_0390.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1463&deg ; 112.981&deg<br/>Ellipsoid height: 177.833 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9813089,28.14634688,194.4426058</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0391.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0391.JPG">C:/Users/18075/Desktop/tiedao/DJI_0391.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1462&deg ; 112.981&deg<br/>Ellipsoid height: 177.266 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.98107,28.14620101,193.8756862</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0392.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0392.JPG">C:/Users/18075/Desktop/tiedao/DJI_0392.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.146&deg ; 112.981&deg<br/>Ellipsoid height: 176.707 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9808524,28.14601933,193.3173101</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0393.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0393.JPG">C:/Users/18075/Desktop/tiedao/DJI_0393.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1458&deg ; 112.981&deg<br/>Ellipsoid height: 176.499 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9806884,28.14581935,193.1087133</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0394.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0394.JPG">C:/Users/18075/Desktop/tiedao/DJI_0394.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1456&deg ; 112.981&deg<br/>Ellipsoid height: 176.241 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9805336,28.1456003,192.8508005</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0395.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0395.JPG">C:/Users/18075/Desktop/tiedao/DJI_0395.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1454&deg ; 112.98&deg<br/>Ellipsoid height: 176.133 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9804092,28.14535299,192.7531454</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0396.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0396.JPG">C:/Users/18075/Desktop/tiedao/DJI_0396.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1451&deg ; 112.98&deg<br/>Ellipsoid height: 176.181 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9803241,28.14509016,192.8010561</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0397.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0397.JPG">C:/Users/18075/Desktop/tiedao/DJI_0397.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.98&deg<br/>Ellipsoid height: 176.626 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9802825,28.14481652,193.2358786</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0398.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0398.JPG">C:/Users/18075/Desktop/tiedao/DJI_0398.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1445&deg ; 112.98&deg<br/>Ellipsoid height: 176.911 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.980297,28.14453875,193.5212956</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0399.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0399.JPG">C:/Users/18075/Desktop/tiedao/DJI_0399.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.98&deg<br/>Ellipsoid height: 177.364 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9803315,28.14426702,193.9740147</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0400.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0400.JPG">C:/Users/18075/Desktop/tiedao/DJI_0400.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.144&deg ; 112.98&deg<br/>Ellipsoid height: 177.996 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9803876,28.14400095,194.6057234</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0401.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0401.JPG">C:/Users/18075/Desktop/tiedao/DJI_0401.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1438&deg ; 112.98&deg<br/>Ellipsoid height: 178.825 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9804877,28.14375093,195.4345167</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0402.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0402.JPG">C:/Users/18075/Desktop/tiedao/DJI_0402.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1435&deg ; 112.981&deg<br/>Ellipsoid height: 179.534 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9806154,28.14351009,196.1443312</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0403.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0403.JPG">C:/Users/18075/Desktop/tiedao/DJI_0403.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.981&deg<br/>Ellipsoid height: 180.322 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9807777,28.14329272,196.9320885</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0404.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0404.JPG">C:/Users/18075/Desktop/tiedao/DJI_0404.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.981&deg<br/>Ellipsoid height: 181.198 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9809497,28.1430944,197.8083303</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0405.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0405.JPG">C:/Users/18075/Desktop/tiedao/DJI_0405.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1429&deg ; 112.981&deg<br/>Ellipsoid height: 182.053 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9811342,28.14291792,198.6632568</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0406.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0406.JPG">C:/Users/18075/Desktop/tiedao/DJI_0406.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1428&deg ; 112.981&deg<br/>Ellipsoid height: 183.014 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9813659,28.14275997,199.6236704</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0407.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0407.JPG">C:/Users/18075/Desktop/tiedao/DJI_0407.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.982&deg<br/>Ellipsoid height: 184.075 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9816352,28.14263678,200.6754523</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0408.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0408.JPG">C:/Users/18075/Desktop/tiedao/DJI_0408.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.982&deg<br/>Ellipsoid height: 185.132 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9819205,28.14254149,201.7321169</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0409.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0409.JPG">C:/Users/18075/Desktop/tiedao/DJI_0409.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.982&deg<br/>Ellipsoid height: 186.108 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9822198,28.14250946,202.7077405</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0410.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0410.JPG">C:/Users/18075/Desktop/tiedao/DJI_0410.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.983&deg<br/>Ellipsoid height: 186.933 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.982513,28.14257236,203.5330828</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0411.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0411.JPG">C:/Users/18075/Desktop/tiedao/DJI_0411.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.983&deg<br/>Ellipsoid height: 187.653 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9827857,28.14268838,204.2534782</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0412.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0412.JPG">C:/Users/18075/Desktop/tiedao/DJI_0412.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1428&deg ; 112.983&deg<br/>Ellipsoid height: 188.348 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9830592,28.14280137,204.9482462</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0413.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0413.JPG">C:/Users/18075/Desktop/tiedao/DJI_0413.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1429&deg ; 112.983&deg<br/>Ellipsoid height: 189.116 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9833429,28.14289802,205.7161335</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0414.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0414.JPG">C:/Users/18075/Desktop/tiedao/DJI_0414.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.143&deg ; 112.984&deg<br/>Ellipsoid height: 189.876 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9836237,28.14300947,206.4758486</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0415.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0415.JPG">C:/Users/18075/Desktop/tiedao/DJI_0415.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.984&deg<br/>Ellipsoid height: 190.496 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.983887,28.14314017,207.0961349</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0416.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0416.JPG">C:/Users/18075/Desktop/tiedao/DJI_0416.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.984&deg<br/>Ellipsoid height: 191.187 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9841358,28.14330289,207.7865848</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0417.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0417.JPG">C:/Users/18075/Desktop/tiedao/DJI_0417.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1435&deg ; 112.984&deg<br/>Ellipsoid height: 191.664 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9843459,28.14349538,208.2641265</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0418.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0418.JPG">C:/Users/18075/Desktop/tiedao/DJI_0418.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.985&deg<br/>Ellipsoid height: 191.941 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845323,28.14371063,208.5313337</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0419.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0419.JPG">C:/Users/18075/Desktop/tiedao/DJI_0419.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1439&deg ; 112.985&deg<br/>Ellipsoid height: 192.173 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9846795,28.14394156,208.7630546</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0420.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0420.JPG">C:/Users/18075/Desktop/tiedao/DJI_0420.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1442&deg ; 112.985&deg<br/>Ellipsoid height: 192.032 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9847804,28.14418885,208.6216267</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0421.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0421.JPG">C:/Users/18075/Desktop/tiedao/DJI_0421.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.985&deg<br/>Ellipsoid height: 191.876 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848466,28.14444394,208.4664016</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0422.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0422.JPG">C:/Users/18075/Desktop/tiedao/DJI_0422.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.984&deg<br/>Ellipsoid height: 189.033 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9839215,28.1442675,205.6332186</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0423.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0423.JPG">C:/Users/18075/Desktop/tiedao/DJI_0423.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.984&deg<br/>Ellipsoid height: 188.237 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9837481,28.14442442,204.8372631</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0424.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0424.JPG">C:/Users/18075/Desktop/tiedao/DJI_0424.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.983&deg<br/>Ellipsoid height: 186.695 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9834066,28.14463802,203.2952894</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0425.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0425.JPG">C:/Users/18075/Desktop/tiedao/DJI_0425.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1448&deg ; 112.983&deg<br/>Ellipsoid height: 185.122 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9829991,28.14478811,201.7217906</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0426.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0426.JPG">C:/Users/18075/Desktop/tiedao/DJI_0426.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.983&deg<br/>Ellipsoid height: 183.338 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9825062,28.14487609,199.9375717</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0427.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0427.JPG">C:/Users/18075/Desktop/tiedao/DJI_0427.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.982&deg<br/>Ellipsoid height: 181.824 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9819831,28.14485251,198.4335776</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0428.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0428.JPG">C:/Users/18075/Desktop/tiedao/DJI_0428.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.982&deg<br/>Ellipsoid height: 180.267 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9815009,28.14472226,196.8769256</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0429.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0429.JPG">C:/Users/18075/Desktop/tiedao/DJI_0429.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1445&deg ; 112.981&deg<br/>Ellipsoid height: 179.287 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9810868,28.14448381,195.8968376</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0430.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0430.JPG">C:/Users/18075/Desktop/tiedao/DJI_0430.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1442&deg ; 112.981&deg<br/>Ellipsoid height: 178.418 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9807133,28.14416376,195.028259</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0431.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0431.JPG">C:/Users/18075/Desktop/tiedao/DJI_0431.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1438&deg ; 112.98&deg<br/>Ellipsoid height: 178.12 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9804549,28.14376989,194.7303533</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0432.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0432.JPG">C:/Users/18075/Desktop/tiedao/DJI_0432.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.98&deg<br/>Ellipsoid height: 178.305 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9803198,28.14333366,194.9154571</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0433.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0433.JPG">C:/Users/18075/Desktop/tiedao/DJI_0433.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1429&deg ; 112.98&deg<br/>Ellipsoid height: 178.815 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9803073,28.14288327,195.4248658</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0434.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0434.JPG">C:/Users/18075/Desktop/tiedao/DJI_0434.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.98&deg<br/>Ellipsoid height: 179.715 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.980404,28.14244132,196.3252212</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0435.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0435.JPG">C:/Users/18075/Desktop/tiedao/DJI_0435.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.142&deg ; 112.981&deg<br/>Ellipsoid height: 180.997 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9806136,28.14201413,197.6067445</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0436.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0436.JPG">C:/Users/18075/Desktop/tiedao/DJI_0436.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1417&deg ; 112.981&deg<br/>Ellipsoid height: 182.523 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9809322,28.14167128,199.1334472</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0437.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0437.JPG">C:/Users/18075/Desktop/tiedao/DJI_0437.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1414&deg ; 112.981&deg<br/>Ellipsoid height: 184.445 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9813366,28.14138708,201.0554402</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0438.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0438.JPG">C:/Users/18075/Desktop/tiedao/DJI_0438.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1413&deg ; 112.982&deg<br/>Ellipsoid height: 186.136 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9818189,28.14128883,202.7359363</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0439.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0439.JPG">C:/Users/18075/Desktop/tiedao/DJI_0439.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1414&deg ; 112.982&deg<br/>Ellipsoid height: 187.654 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9823137,28.1413783,204.2538086</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0440.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0440.JPG">C:/Users/18075/Desktop/tiedao/DJI_0440.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1414&deg ; 112.983&deg<br/>Ellipsoid height: 189.175 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9828133,28.14141826,205.7749306</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0441.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0441.JPG">C:/Users/18075/Desktop/tiedao/DJI_0441.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1415&deg ; 112.983&deg<br/>Ellipsoid height: 190.75 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9833221,28.14151558,207.3495292</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0442.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0442.JPG">C:/Users/18075/Desktop/tiedao/DJI_0442.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1417&deg ; 112.984&deg<br/>Ellipsoid height: 191.726 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9837496,28.14169732,208.3164601</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0443.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0443.JPG">C:/Users/18075/Desktop/tiedao/DJI_0443.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.142&deg ; 112.984&deg<br/>Ellipsoid height: 192.66 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9841371,28.14199522,209.2597259</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0444.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0444.JPG">C:/Users/18075/Desktop/tiedao/DJI_0444.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1423&deg ; 112.984&deg<br/>Ellipsoid height: 193.037 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9843993,28.14233789,209.6373799</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0445.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0445.JPG">C:/Users/18075/Desktop/tiedao/DJI_0445.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.985&deg<br/>Ellipsoid height: 193.211 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845579,28.14264074,209.8014878</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0446.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0446.JPG">C:/Users/18075/Desktop/tiedao/DJI_0446.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1429&deg ; 112.985&deg<br/>Ellipsoid height: 192.821 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845561,28.14290003,209.4106156</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0447.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0447.JPG">C:/Users/18075/Desktop/tiedao/DJI_0447.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.985&deg<br/>Ellipsoid height: 192.511 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845571,28.14313397,209.101215</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0448.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0448.JPG">C:/Users/18075/Desktop/tiedao/DJI_0448.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1434&deg ; 112.985&deg<br/>Ellipsoid height: 192.088 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845531,28.14338349,208.6777583</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0449.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0449.JPG">C:/Users/18075/Desktop/tiedao/DJI_0449.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1436&deg ; 112.985&deg<br/>Ellipsoid height: 191.8 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.984512,28.14359929,208.3895968</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0450.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0450.JPG">C:/Users/18075/Desktop/tiedao/DJI_0450.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.986&deg<br/>Ellipsoid height: 198.651 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862821,28.1437422,215.2408787</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0451.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0451.JPG">C:/Users/18075/Desktop/tiedao/DJI_0451.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.986&deg<br/>Ellipsoid height: 198.832 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862961,28.14366012,215.4222573</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0452.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0452.JPG">C:/Users/18075/Desktop/tiedao/DJI_0452.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1434&deg ; 112.986&deg<br/>Ellipsoid height: 199.384 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863534,28.14342984,215.9740673</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0453.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0453.JPG">C:/Users/18075/Desktop/tiedao/DJI_0453.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.143&deg ; 112.987&deg<br/>Ellipsoid height: 200.689 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9865669,28.1430413,217.2691756</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0454.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0454.JPG">C:/Users/18075/Desktop/tiedao/DJI_0454.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.987&deg<br/>Ellipsoid height: 202.227 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9869199,28.14272042,218.8070542</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0455.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0455.JPG">C:/Users/18075/Desktop/tiedao/DJI_0455.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.987&deg<br/>Ellipsoid height: 204.005 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.987354,28.14249544,220.584678</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0456.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0456.JPG">C:/Users/18075/Desktop/tiedao/DJI_0456.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.988&deg<br/>Ellipsoid height: 205.751 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9878458,28.14239937,222.3305812</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0457.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0457.JPG">C:/Users/18075/Desktop/tiedao/DJI_0457.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.988&deg<br/>Ellipsoid height: 207.319 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9883495,28.14242504,223.8994093</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0458.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0458.JPG">C:/Users/18075/Desktop/tiedao/DJI_0458.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.989&deg<br/>Ellipsoid height: 208.56 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.988824,28.14258003,225.1303122</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0459.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0459.JPG">C:/Users/18075/Desktop/tiedao/DJI_0459.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1428&deg ; 112.989&deg<br/>Ellipsoid height: 209.512 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9892292,28.14284825,226.0817489</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0460.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0460.JPG">C:/Users/18075/Desktop/tiedao/DJI_0460.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1432&deg ; 112.989&deg<br/>Ellipsoid height: 209.96 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9894943,28.14322022,226.5300558</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0461.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0461.JPG">C:/Users/18075/Desktop/tiedao/DJI_0461.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1436&deg ; 112.99&deg<br/>Ellipsoid height: 209.856 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9896291,28.14363736,226.4264486</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0462.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0462.JPG">C:/Users/18075/Desktop/tiedao/DJI_0462.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.99&deg<br/>Ellipsoid height: 209.364 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9896551,28.14407761,225.934442</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0463.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0463.JPG">C:/Users/18075/Desktop/tiedao/DJI_0463.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1445&deg ; 112.99&deg<br/>Ellipsoid height: 208.398 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9895463,28.14449526,224.9683058</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0464.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0464.JPG">C:/Users/18075/Desktop/tiedao/DJI_0464.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1449&deg ; 112.989&deg<br/>Ellipsoid height: 207.138 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9893017,28.14487001,223.7177661</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0465.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0465.JPG">C:/Users/18075/Desktop/tiedao/DJI_0465.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1452&deg ; 112.989&deg<br/>Ellipsoid height: 205.46 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9889327,28.14518741,222.0402925</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0466.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0466.JPG">C:/Users/18075/Desktop/tiedao/DJI_0466.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1454&deg ; 112.989&deg<br/>Ellipsoid height: 203.757 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9885007,28.14538284,220.3373618</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0467.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0467.JPG">C:/Users/18075/Desktop/tiedao/DJI_0467.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1455&deg ; 112.988&deg<br/>Ellipsoid height: 201.969 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9880034,28.14548039,218.5488526</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0468.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0468.JPG">C:/Users/18075/Desktop/tiedao/DJI_0468.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1454&deg ; 112.988&deg<br/>Ellipsoid height: 200.306 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9875002,28.14544254,216.8855039</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0469.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0469.JPG">C:/Users/18075/Desktop/tiedao/DJI_0469.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1453&deg ; 112.987&deg<br/>Ellipsoid height: 199.019 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9870314,28.14528159,215.60941</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0470.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0470.JPG">C:/Users/18075/Desktop/tiedao/DJI_0470.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.145&deg ; 112.987&deg<br/>Ellipsoid height: 198.05 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9866347,28.14499673,214.6397303</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0471.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0471.JPG">C:/Users/18075/Desktop/tiedao/DJI_0471.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.986&deg<br/>Ellipsoid height: 197.659 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9863518,28.1446173,214.2489619</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0472.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0472.JPG">C:/Users/18075/Desktop/tiedao/DJI_0472.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1442&deg ; 112.986&deg<br/>Ellipsoid height: 197.77 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862026,28.14417998,214.3597748</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0473.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0473.JPG">C:/Users/18075/Desktop/tiedao/DJI_0473.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.986&deg<br/>Ellipsoid height: 198.42 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862038,28.1437238,215.0095262</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0474.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0474.JPG">C:/Users/18075/Desktop/tiedao/DJI_0474.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.988&deg<br/>Ellipsoid height: 204.047 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.988031,28.14426456,220.627371</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0475.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0475.JPG">C:/Users/18075/Desktop/tiedao/DJI_0475.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.988&deg<br/>Ellipsoid height: 203.96 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9880219,28.14427044,220.5402181</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0476.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0476.JPG">C:/Users/18075/Desktop/tiedao/DJI_0476.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.988&deg<br/>Ellipsoid height: 203.562 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.987917,28.14433869,220.1419208</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0477.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0477.JPG">C:/Users/18075/Desktop/tiedao/DJI_0477.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.988&deg<br/>Ellipsoid height: 202.677 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.987719,28.14444814,219.2571094</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0478.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0478.JPG">C:/Users/18075/Desktop/tiedao/DJI_0478.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.987&deg<br/>Ellipsoid height: 201.699 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9874823,28.14455487,218.2787339</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0479.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0479.JPG">C:/Users/18075/Desktop/tiedao/DJI_0479.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.987&deg<br/>Ellipsoid height: 200.746 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9872277,28.14463329,217.3255161</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0480.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0480.JPG">C:/Users/18075/Desktop/tiedao/DJI_0480.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.987&deg<br/>Ellipsoid height: 199.743 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9869606,28.14468415,216.3234099</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0481.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0481.JPG">C:/Users/18075/Desktop/tiedao/DJI_0481.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.987&deg<br/>Ellipsoid height: 198.838 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9866936,28.14469014,215.4176339</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0482.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0482.JPG">C:/Users/18075/Desktop/tiedao/DJI_0482.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1447&deg ; 112.986&deg<br/>Ellipsoid height: 198.142 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9864404,28.14467304,214.73214</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0483.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0483.JPG">C:/Users/18075/Desktop/tiedao/DJI_0483.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.986&deg<br/>Ellipsoid height: 197.228 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9861544,28.14463279,213.8175305</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0484.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0484.JPG">C:/Users/18075/Desktop/tiedao/DJI_0484.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1446&deg ; 112.986&deg<br/>Ellipsoid height: 196.277 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9858625,28.14456128,212.866622</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0485.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0485.JPG">C:/Users/18075/Desktop/tiedao/DJI_0485.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1444&deg ; 112.986&deg<br/>Ellipsoid height: 195.563 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9855883,28.14444957,212.1533435</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0486.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0486.JPG">C:/Users/18075/Desktop/tiedao/DJI_0486.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1443&deg ; 112.985&deg<br/>Ellipsoid height: 194.978 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9853314,28.14430322,211.5682503</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0487.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0487.JPG">C:/Users/18075/Desktop/tiedao/DJI_0487.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.985&deg<br/>Ellipsoid height: 194.422 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9850928,28.14413099,211.0118231</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0488.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0488.JPG">C:/Users/18075/Desktop/tiedao/DJI_0488.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1439&deg ; 112.985&deg<br/>Ellipsoid height: 193.962 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9848898,28.14393262,210.5522907</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0489.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0489.JPG">C:/Users/18075/Desktop/tiedao/DJI_0489.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.985&deg<br/>Ellipsoid height: 193.736 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9847228,28.14371085,210.3256823</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0490.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0490.JPG">C:/Users/18075/Desktop/tiedao/DJI_0490.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1435&deg ; 112.985&deg<br/>Ellipsoid height: 193.637 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845915,28.1434714,210.2269021</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0491.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0491.JPG">C:/Users/18075/Desktop/tiedao/DJI_0491.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1432&deg ; 112.984&deg<br/>Ellipsoid height: 193.647 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844938,28.14322273,210.2468548</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0492.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0492.JPG">C:/Users/18075/Desktop/tiedao/DJI_0492.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.143&deg ; 112.984&deg<br/>Ellipsoid height: 193.822 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844272,28.14296842,210.4223171</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0493.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0493.JPG">C:/Users/18075/Desktop/tiedao/DJI_0493.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.984&deg<br/>Ellipsoid height: 194.125 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844058,28.14270954,210.7253139</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0494.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0494.JPG">C:/Users/18075/Desktop/tiedao/DJI_0494.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1425&deg ; 112.984&deg<br/>Ellipsoid height: 194.534 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844239,28.14245233,211.1338739</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0495.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0495.JPG">C:/Users/18075/Desktop/tiedao/DJI_0495.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1422&deg ; 112.984&deg<br/>Ellipsoid height: 195.032 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9844861,28.14220172,211.6315275</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0496.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0496.JPG">C:/Users/18075/Desktop/tiedao/DJI_0496.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.142&deg ; 112.985&deg<br/>Ellipsoid height: 195.743 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9845931,28.14195186,212.3328214</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0497.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0497.JPG">C:/Users/18075/Desktop/tiedao/DJI_0497.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1417&deg ; 112.985&deg<br/>Ellipsoid height: 196.56 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9847393,28.14171946,213.1503727</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0498.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0498.JPG">C:/Users/18075/Desktop/tiedao/DJI_0498.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1415&deg ; 112.985&deg<br/>Ellipsoid height: 197.452 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9849202,28.14150144,214.0418126</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0499.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0499.JPG">C:/Users/18075/Desktop/tiedao/DJI_0499.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1413&deg ; 112.985&deg<br/>Ellipsoid height: 198.484 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9851363,28.14131063,215.0738407</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0500.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0500.JPG">C:/Users/18075/Desktop/tiedao/DJI_0500.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1412&deg ; 112.985&deg<br/>Ellipsoid height: 199.671 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9853938,28.14117417,216.2612372</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0501.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0501.JPG">C:/Users/18075/Desktop/tiedao/DJI_0501.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1411&deg ; 112.986&deg<br/>Ellipsoid height: 200.865 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9856785,28.14107988,217.4552273</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0502.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0502.JPG">C:/Users/18075/Desktop/tiedao/DJI_0502.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.141&deg ; 112.986&deg<br/>Ellipsoid height: 201.788 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9859659,28.14101098,218.3776045</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0503.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0503.JPG">C:/Users/18075/Desktop/tiedao/DJI_0503.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.141&deg ; 112.986&deg<br/>Ellipsoid height: 202.87 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9862632,28.1409662,219.4595626</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0504.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0504.JPG">C:/Users/18075/Desktop/tiedao/DJI_0504.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.141&deg ; 112.987&deg<br/>Ellipsoid height: 203.914 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9865713,28.1409556,220.494208</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0505.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0505.JPG">C:/Users/18075/Desktop/tiedao/DJI_0505.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.141&deg ; 112.987&deg<br/>Ellipsoid height: 204.843 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9868774,28.14098351,221.4229122</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0506.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0506.JPG">C:/Users/18075/Desktop/tiedao/DJI_0506.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.141&deg ; 112.987&deg<br/>Ellipsoid height: 205.683 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.987171,28.14104767,222.2633608</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0507.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0507.JPG">C:/Users/18075/Desktop/tiedao/DJI_0507.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1411&deg ; 112.987&deg<br/>Ellipsoid height: 206.503 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9874501,28.14114171,223.0833824</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0508.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0508.JPG">C:/Users/18075/Desktop/tiedao/DJI_0508.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1413&deg ; 112.988&deg<br/>Ellipsoid height: 207.128 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9877128,28.14125947,223.7075857</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0509.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0509.JPG">C:/Users/18075/Desktop/tiedao/DJI_0509.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1414&deg ; 112.988&deg<br/>Ellipsoid height: 207.483 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9879321,28.14139176,224.0629817</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0510.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0510.JPG">C:/Users/18075/Desktop/tiedao/DJI_0510.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1415&deg ; 112.988&deg<br/>Ellipsoid height: 207.982 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9881086,28.14151635,224.5615743</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0511.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0511.JPG">C:/Users/18075/Desktop/tiedao/DJI_0511.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1417&deg ; 112.988&deg<br/>Ellipsoid height: 208.327 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9882757,28.14168003,224.9071549</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0512.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0512.JPG">C:/Users/18075/Desktop/tiedao/DJI_0512.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1419&deg ; 112.988&deg<br/>Ellipsoid height: 208.536 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9884337,28.14188719,225.1158019</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0513.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0513.JPG">C:/Users/18075/Desktop/tiedao/DJI_0513.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1421&deg ; 112.989&deg<br/>Ellipsoid height: 208.655 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9885644,28.14210992,225.2254264</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0514.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0514.JPG">C:/Users/18075/Desktop/tiedao/DJI_0514.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1424&deg ; 112.989&deg<br/>Ellipsoid height: 208.585 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9886616,28.14235635,225.1546012</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0515.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0515.JPG">C:/Users/18075/Desktop/tiedao/DJI_0515.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1426&deg ; 112.989&deg<br/>Ellipsoid height: 208.366 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9887125,28.14256541,224.9356494</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0516.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0516.JPG">C:/Users/18075/Desktop/tiedao/DJI_0516.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1427&deg ; 112.989&deg<br/>Ellipsoid height: 208.233 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9887328,28.14272612,224.8031028</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0517.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0517.JPG">C:/Users/18075/Desktop/tiedao/DJI_0517.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1429&deg ; 112.989&deg<br/>Ellipsoid height: 208.122 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9887276,28.14287682,224.6920669</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0518.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0518.JPG">C:/Users/18075/Desktop/tiedao/DJI_0518.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1431&deg ; 112.989&deg<br/>Ellipsoid height: 207.734 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9887059,28.14306708,224.3040479</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0519.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0519.JPG">C:/Users/18075/Desktop/tiedao/DJI_0519.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1433&deg ; 112.989&deg<br/>Ellipsoid height: 207.249 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9886628,28.14326102,223.8288885</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0520.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0520.JPG">C:/Users/18075/Desktop/tiedao/DJI_0520.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1435&deg ; 112.989&deg<br/>Ellipsoid height: 206.724 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9885784,28.14347299,223.3038599</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0521.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0521.JPG">C:/Users/18075/Desktop/tiedao/DJI_0521.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1437&deg ; 112.988&deg<br/>Ellipsoid height: 206.22 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9884856,28.14366221,222.7996461</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0522.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0522.JPG">C:/Users/18075/Desktop/tiedao/DJI_0522.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1438&deg ; 112.988&deg<br/>Ellipsoid height: 205.682 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9883789,28.14382226,222.2615908</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0523.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0523.JPG">C:/Users/18075/Desktop/tiedao/DJI_0523.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.144&deg ; 112.988&deg<br/>Ellipsoid height: 205.009 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9882332,28.14397976,221.5894243</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0524.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0524.JPG">C:/Users/18075/Desktop/tiedao/DJI_0524.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1441&deg ; 112.988&deg<br/>Ellipsoid height: 204.481 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9881137,28.14407814,221.0611412</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0525.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0525.JPG">C:/Users/18075/Desktop/tiedao/DJI_0525.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 1<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.68028 mm<br/>Position (WGS84): 28.1442&deg ; 112.988&deg<br/>Ellipsoid height: 204.052 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9879894,28.14417117,220.6324303</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0300.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0300.JPG">C:/Users/18075/Desktop/tiedao/DJI_0300.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 2<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.23887 mm<br/>Position (WGS84): 28.1429&deg ; 112.986&deg<br/>Ellipsoid height: 159.454 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9855588,28.14287058,176.0442683</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0301.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0301.JPG">C:/Users/18075/Desktop/tiedao/DJI_0301.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 2<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.23887 mm<br/>Position (WGS84): 28.1429&deg ; 112.986&deg<br/>Ellipsoid height: 155.731 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9855903,28.14290071,172.3207356</coordinates>
+				</Point>
+			</Placemark>
+			<Placemark>
+				<name>DJI_0302.JPG</name>
+				<description><![CDATA[<a href="C:/Users/18075/Desktop/tiedao/DJI_0302.JPG">C:/Users/18075/Desktop/tiedao/DJI_0302.JPG</a><br/>Component: main component<br/>Photogroup: Photogroup 2<br/>Image dimensions: 4032x3024<br/>Camera model: FC3582<br/>Focal length: 6.23887 mm<br/>Position (WGS84): 28.1429&deg ; 112.986&deg<br/>Ellipsoid height: 156.055 m]]></description>
+				<styleUrl>#completePose </styleUrl>
+				<Point>
+					<altitudeMode>absolute</altitudeMode>
+					<coordinates>112.9855808,28.14289802,172.6454822</coordinates>
+				</Point>
+			</Placemark>
+	</Document>
+</kml>

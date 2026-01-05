@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<title>校园三维模型判别器（本地优先 + 最高细节）</title>
+
+<!-- 本地 Cesium -->
+<script>window.CESIUM_BASE_URL = './Cesium/';</script>
+<script src="./Cesium/Cesium.js"></script>
+<link href="./Cesium/Widgets/widgets.css" rel="stylesheet">
+
+<style>
+  html,body,#cesium{width:100%;height:100%;margin:0;background:#101014}
+  .ui{position:absolute;left:12px;top:12px;z-index:10;background:rgba(42,42,42,.92);color:#fff;padding:10px 12px;border-radius:12px;font:12px system-ui}
+  .ui .row{margin-top:6px}
+  .btn{cursor:pointer;padding:6px 8px;border-radius:6px;border:1px solid #888;background:#2b2b2b;color:#fff;margin-right:6px}
+  .sel{background:#2b2b2b;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px}
+  #log{position:absolute;right:10px;bottom:10px;z-index:10;width:460px;max-height:40vh;overflow:auto;background:rgba(0,0,0,.65);color:#0f0;padding:8px;font:12px ui-monospace,Consolas,monospace;border-radius:8px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="cesium"></div>
+
+<div class="ui">
+  <b>我的模型判别器（始终最高细节）</b>
+  <div class="row">
+    <button id="btnFly" class="btn">飞到模型</button>
+    <button id="home" class="btn">回到世界</button>
+    <label style="margin-left:8px;">地形 <input id="ter" type="checkbox"></label>
+  </div>
+  <div class="row">
+    底图：
+    <select id="basemap" class="sel">
+      <option value="solid" selected>纯色（离线）</option>
+      <option value="osm">OpenStreetMap（需联网）</option>
+    </select>
+  </div>
+  <div class="row">
+    <button id="btnHide" class="btn">隐藏模型</button>
+    <button id="btnShow" class="btn">显示模型</button>
+    <button id="btnTint" class="btn">给模型染色</button>
+    <button id="btnClear" class="btn">清除染色</button>
+  </div>
+  <div class="row">
+    <button id="btnBBoxOn" class="btn">包围盒开</button>
+    <button id="btnBBoxOff" class="btn">包围盒关</button>
+  </div>
+  <div class="row">
+    高度微调(m)：<span id="hv">0</span><br>
+    <input id="h" type="range" min="-100" max="100" step="0.5" value="0" style="width:260px;">
+  </div>
+</div>
+
+<pre id="log">日志：</pre>
+
+<script>
+  // ===== 本地 tileset 路径 =====
+  const LOCAL_TILESET_URL = './Productions/Production_2/Scene/Production_2.json';
+  // ===========================
+
+  const log=(m)=>{const el=document.getElementById('log');el.textContent+='\n'+m;el.scrollTop=el.scrollHeight;console.log(m);};
+
+  // 离线纯色底图
+  const SOLID_PIXEL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHpAL7n3h6pQAAAABJRU5ErkJggg==";
+
+  // 初始化 Viewer
+  const viewer = new Cesium.Viewer('cesium', {
+    animation:false, timeline:false, baseLayerPicker:false, sceneModePicker:true,
+    imageryProvider: new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }),
+    terrainProvider: new Cesium.EllipsoidTerrainProvider()
+  });
+  viewer.scene.requestRenderMode = true;
+
+  // 渲染端更锐
+  viewer.resolutionScale = Math.min(window.devicePixelRatio, 2);
+  try{
+    if (viewer.scene.postProcessStages?.fxaa) viewer.scene.postProcessStages.fxaa.enabled = false;
+    if (Cesium.FeatureDetection.supportsWebgl2?.() && viewer.scene.msaaSamples !== undefined) {
+      viewer.scene.msaaSamples = 4;
+    }
+    viewer.scene.fog.enabled = false;
+  }catch{}
+
+  // 地形切换
+  async function setTerrain(enabled) {
+    try {
+      if (!enabled) { viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider(); return; }
+      if (Cesium.createWorldTerrain) {
+        viewer.terrainProvider = Cesium.createWorldTerrain();
+      } else if (Cesium.CesiumTerrainProvider?.fromIonAssetId) {
+        viewer.terrainProvider = await Cesium.CesiumTerrainProvider.fromIonAssetId(1);
+      } else {
+        log('⚠️ 当前 Cesium 不含 WorldTerrain，回退椭球');
+        viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider();
+      }
+      viewer.scene.requestRender();
+    } catch(e){ log('❌ 切换地形失败：' + (e?.message || e)); }
+  }
+  document.getElementById('ter').addEventListener('change', (e)=> setTerrain(e.target.checked));
+  setTerrain(false);
+
+  // 底图切换
+  document.getElementById('basemap').addEventListener('change', (e)=>{
+    viewer.imageryLayers.removeAll();
+    if (e.target.value === 'osm') {
+      viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
+        url: 'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+      }));
+    } else {
+      viewer.imageryLayers.addImageryProvider(new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }));
+    }
+    viewer.scene.requestRender();
+  });
+
+  let tileset = null;
+
+  // —— 始终最高细节（强烈模式，性能开销大）——
+  function alwaysMaxDetail(ts){
+    ts.maximumScreenSpaceError = 0.8;
+    ts.dynamicScreenSpaceError = false;
+
+    ts.skipLevelOfDetail = false;
+    ts.immediatelyLoadDesiredLevelOfDetail = true;
+    ts.loadSiblings = false;
+    ts.preferLeaves = true;
+    ts.preloadFlightDestinations = true;
+
+    try { ts.useFoveatedScreenSpaceError = false; } catch {}
+    try { ts.foveatedScreenSpaceError = 0.0; } catch {}
+    try { ts.foveatedMinimumScreenSpaceError = 0.0; } catch {}
+    try { ts.foveatedConeSize = 1.0; } catch {}
+
+    if (ts.maximumNumberOfLoadedTiles !== undefined) ts.maximumNumberOfLoadedTiles = 20000;
+
+    if (viewer.scene.globe) {
+      try { viewer.scene.globe.maximumScreenSpaceError = 1.0; } catch {}
+    }
+    viewer.scene.requestRender();
+  }
+
+  // 加载本地 3D Tiles
+  (async function(){
+    try{
+      log('尝试加载本地 3D Tiles: ' + LOCAL_TILESET_URL);
+      tileset = await Cesium.Cesium3DTileset.fromUrl(LOCAL_TILESET_URL);
+      viewer.scene.primitives.add(tileset);
+      await tileset.readyPromise;
+      log('✅ 本地 3D Tiles 加载成功');
+
+      // 极致细节
+      alwaysMaxDetail(tileset);
+
+      // 调试函数
+      window._hideTileset = () => { if (tileset) tileset.show = false; viewer.scene.requestRender(); };
+      window._showTileset = () => { if (tileset) tileset.show = true; viewer.scene.requestRender(); };
+      window._tintTileset = () => {
+        if (!tileset) return;
+        tileset.style = new Cesium.Cesium3DTileStyle({ color:"color('orange',0.6)" });
+        viewer.scene.requestRender();
+      };
+      window._clearStyle = () => { if (tileset) tileset.style = undefined; viewer.scene.requestRender(); };
+      window._bboxOn  = () => { if (tileset) tileset.debugShowBoundingVolume = true; viewer.scene.requestRender(); };
+      window._bboxOff = () => { if (tileset) tileset.debugShowBoundingVolume = false; viewer.scene.requestRender(); };
+
+      // 按钮
+      document.getElementById('btnFly').onclick   = ()=> viewer.flyTo(tileset).catch(()=> viewer.zoomTo(tileset));
+      document.getElementById('btnHide').onclick  = ()=> window._hideTileset();
+      document.getElementById('btnShow').onclick  = ()=> window._showTileset();
+      document.getElementById('btnTint').onclick  = ()=> window._tintTileset();
+      document.getElementById('btnClear').onclick = ()=> window._clearStyle();
+      document.getElementById('btnBBoxOn').onclick = ()=> window._bboxOn();
+      document.getElementById('btnBBoxOff').onclick= ()=> window._bboxOff();
+      document.getElementById('home').onclick = ()=> viewer.camera.flyHome(1.2);
+
+      // 高度微调
+      const slider = document.getElementById('h'), hv = document.getElementById('hv');
+      slider.oninput = ()=>{
+        hv.textContent = slider.value;
+        if (!tileset) return;
+        const c = Cesium.Cartographic.fromCartesian(tileset.boundingSphere.center);
+        const p0 = Cesium.Cartesian3.fromRadians(c.longitude, c.latitude, 0);
+        const p1 = Cesium.Cartesian3.fromRadians(c.longitude, c.latitude, Number(slider.value));
+        tileset.modelMatrix = Cesium.Matrix4.fromTranslation(
+          Cesium.Cartesian3.subtract(p1, p0, new Cesium.Cartesian3())
+        );
+        viewer.scene.requestRender();
+      };
+
+      // 自动飞到模型
+      viewer.flyTo(tileset);
+    }catch(e){
+      log('❌ 加载失败：' + (e?.message || e));
+      alert('本地 3D Tiles 加载失败：' + (e?.message || e));
+    }
+  })();
+
+  // 全局错误捕获
+  window.addEventListener('error', e=> log('❌ JS错误：'+e.message));
+  window.addEventListener('unhandledrejection', e=> log('❌ Promise：'+(e.reason?.message || e.reason)));
+</script>
+</body>
+</html>

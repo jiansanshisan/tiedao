@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<title>二维选区 ➜ 三维展开（本地多模型 + 底图 + UI优化）</title>
+
+<!-- Cesium 本地 -->
+<script>window.CESIUM_BASE_URL = './Cesium/';</script>
+<script src="./Cesium/Cesium.js"></script>
+<link href="./Cesium/Widgets/widgets.css" rel="stylesheet">
+
+<!-- Leaflet + Leaflet.draw（CDN） -->
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.css"/>
+<script src="https://unpkg.com/leaflet-draw@1.0.4/dist/leaflet.draw.js"></script>
+
+<style>
+  html,body{height:100%;margin:0;background:#101014;font:12px system-ui}
+  .wrap{display:flex;height:100%;}
+  #map2d{width:40%;min-width:420px;background:#0c0c10;}
+  #cesium{flex:1;}
+
+/* -------- 左上角绘图面板美化（不会覆盖图标） -------- */
+.leaflet-control-container .leaflet-top.leaflet-left {
+  margin-top: 80px; /* 下移一点，避免与右上角重叠 */
+}
+
+.leaflet-draw-toolbar {
+  background: rgba(42,42,42,.9);
+  border-radius: 8px;
+  padding: 6px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+/* 关键：不要再用 background: ... 覆盖，否则会抹掉图标 */
+.leaflet-draw-toolbar a {
+  width: 32px !important;
+  height: 32px !important;
+  border: 1px solid #555 !important;
+  border-radius: 6px;
+  box-shadow: none;
+  /* 不设置 background，让 Leaflet.draw 自己的 background-image 生效 */
+}
+
+/* 动作条( Save / Cancel 等 )保留暗色皮肤 */
+.leaflet-draw-actions {
+  background: rgba(42,42,42,.9) !important;
+  border-radius: 8px;
+  padding: 4px 8px !important;
+}
+.leaflet-draw-actions a {
+  background: #2b2b2b !important;
+  border: 1px solid #666 !important;
+  border-radius: 4px !important;
+  margin: 2px !important;
+  color: #fff !important;
+}
+
+
+  /* -------- 右上角三维控制面板 -------- */
+  .panel{
+    position:absolute;right:10px;top:10px;z-index:1000;
+    background:rgba(42,42,42,.92);color:#fff;
+    padding:10px 12px;border-radius:12px;
+    font:13px system-ui;min-width:250px;
+  }
+  .panel .row{margin-top:8px;display:flex;align-items:center;flex-wrap:wrap;gap:8px;}
+  .btn{cursor:pointer;padding:6px 10px;border-radius:6px;border:1px solid #888;background:#2b2b2b;color:#fff;}
+  .sel{background:#2b2b2b;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px;}
+  #log{position:absolute;right:10px;bottom:10px;z-index:10;width:460px;max-height:38vh;overflow:auto;background:rgba(0,0,0,.65);color:#0f0;padding:8px;font:12px ui-monospace,Consolas,monospace;border-radius:8px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div id="map2d"></div>
+  <div id="cesium"></div>
+</div>
+
+<!-- 三维控制面板 -->
+<div class="panel">
+  <b>三维控制</b>
+  <div class="row">
+    模型：
+    <select id="modelSel" class="sel">
+      <option value="主校区" selected>主校区</option>
+      <option value="东门新区">东门新区</option>
+      <option value="桥梁测试区">桥梁测试区</option>
+    </select>
+    <button id="btnReload" class="btn">加载模型</button>
+  </div>
+  <div class="row">
+    底图：
+    <select id="basemap" class="sel">
+      <option value="osm" selected>OpenStreetMap（需联网）</option>
+      <option value="solid">纯色（离线）</option>
+    </select>
+  </div>
+  <div class="row">
+    <label><input id="clipOn" type="checkbox" checked/> 启用裁剪</label>
+    <button id="btnClear" class="btn">清除选择</button>
+    <button id="btnHome" class="btn">回到世界</button>
+  </div>
+</div>
+
+<pre id="log">日志：</pre>
+
+<script>
+/* ============ 模型配置（可扩展多个） ============ */
+const TILESETS = {
+  "主校区": "./Productions/Production_2/Scene/Production_2.json",
+  "东门新区": "./Productions/Production_3/Scene/Production_3.json",
+  "桥梁测试区": "./Productions/Bridge/Scene/Bridge.json"
+};
+/* ================================================= */
+
+const log=(m)=>{const el=document.getElementById('log');el.textContent+='\n'+m;el.scrollTop=el.scrollHeight;console.log(m);};
+
+// ---------- 1) Cesium 初始化 ----------
+const SOLID_PIXEL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHpAL7n3h6pQAAAABJRU5ErkJggg==";
+const viewer = new Cesium.Viewer('cesium', {
+  animation:false,timeline:false,baseLayerPicker:false,sceneModePicker:true,
+  imageryProvider:new Cesium.UrlTemplateImageryProvider({url:'https://tile.openstreetmap.org/{z}/{x}/{y}.png'}),
+  terrainProvider:new Cesium.EllipsoidTerrainProvider()
+});
+viewer.scene.requestRenderMode=true;
+
+// 切换底图
+function setBasemap(type){
+  viewer.imageryLayers.removeAll();
+  if(type==='osm'){
+    viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({
+      url:'https://tile.openstreetmap.org/{z}/{x}/{y}.png'
+    }));
+  }else{
+    viewer.imageryLayers.addImageryProvider(new Cesium.SingleTileImageryProvider({url:SOLID_PIXEL}));
+  }
+  viewer.scene.requestRender();
+}
+document.getElementById('basemap').addEventListener('change',e=>setBasemap(e.target.value));
+
+// 图像清晰度优化
+viewer.resolutionScale=Math.min(window.devicePixelRatio,2);
+try{
+  if(viewer.scene.postProcessStages?.fxaa)viewer.scene.postProcessStages.fxaa.enabled=false;
+  if(Cesium.FeatureDetection.supportsWebgl2?.()&&viewer.scene.msaaSamples!==undefined){viewer.scene.msaaSamples=4;}
+  viewer.scene.fog.enabled=false;
+}catch{}
+
+// 高细节锁定
+function lockMaxDetail(ts){
+  ts.maximumScreenSpaceError=0.8;ts.dynamicScreenSpaceError=false;
+  ts.skipLevelOfDetail=false;ts.immediatelyLoadDesiredLevelOfDetail=true;
+  ts.loadSiblings=false;ts.preferLeaves=true;ts.preloadFlightDestinations=true;
+  viewer.scene.postRender.addEventListener(()=>{ts.maximumScreenSpaceError=0.8;});
+  viewer.scene.requestRender();
+}
+
+// 加载模型函数
+let tileset=null;
+async function loadTilesetByName(name){
+  const url=TILESETS[name];if(!url){alert('未找到模型路径：'+name);return;}
+  if(tileset)viewer.scene.primitives.remove(tileset);
+  log('加载模型：'+name+' → '+url);
+  try{
+    tileset=await Cesium.Cesium3DTileset.fromUrl(url);
+    viewer.scene.primitives.add(tileset);
+    await tileset.readyPromise;
+    lockMaxDetail(tileset);
+    viewer.flyTo(tileset);
+    log('✅ 模型加载完成：'+name);
+  }catch(e){log('❌ 加载失败：'+(e?.message||e));}
+}
+document.getElementById('btnReload').onclick=()=>loadTilesetByName(document.getElementById('modelSel').value);
+
+// 默认加载主校区
+loadTilesetByName("主校区");
+
+// ---------- 2) Leaflet ----------
+const map=L.map('map2d',{center:[28.14388,112.98478],zoom:16});
+L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OSM'}).addTo(map);
+
+const drawnItems=new L.FeatureGroup().addTo(map);
+const drawControl=new L.Control.Draw({
+  position:'topleft',
+  draw:{marker:false,circle:false,circlemarker:false,rectangle:false,polyline:false,polygon:{allowIntersection:false,showArea:true,shapeOptions:{color:'#ff6a00',weight:2}}},
+  edit:{featureGroup:drawnItems}
+});
+map.addControl(drawControl);
+
+let currentPolygon=null;
+
+// 经纬度转笛卡尔
+function leafletLatLngsToCartesian(latlngs){
+  return latlngs.map(ll=>Cesium.Cartesian3.fromDegrees(ll.lng,ll.lat,0.0));
+}
+function leafletLatLngsToRectangle(latlngs){
+  let west=180,south=90,east=-180,north=-90;
+  latlngs.forEach(ll=>{west=Math.min(west,ll.lng);south=Math.min(south,ll.lat);east=Math.max(east,ll.lng);north=Math.max(north,ll.lat);});
+  return Cesium.Rectangle.fromDegrees(west,south,east,north);
+}
+
+// 裁剪平面生成
+function createClippingPlanesFromPolygon(positions){
+  const planes=[];let cx=0,cy=0,cz=0;positions.forEach(p=>{cx+=p.x;cy+=p.y;cz+=p.z;});
+  cx/=positions.length;cy/=positions.length;cz/=positions.length;
+  const center=new Cesium.Cartesian3(cx,cy,cz);
+  for(let i=0;i<positions.length;i++){
+    const p1=positions[i];const p2=positions[(i+1)%positions.length];
+    const edge=Cesium.Cartesian3.subtract(p2,p1,new Cesium.Cartesian3());
+    Cesium.Cartesian3.normalize(edge,edge);
+    const mid=Cesium.Cartesian3.lerp(p1,p2,0.5,new Cesium.Cartesian3());
+    const toCenter=Cesium.Cartesian3.subtract(center,mid,new Cesium.Cartesian3());
+    const normal=Cesium.Cartesian3.cross(edge,toCenter,new Cesium.Cartesian3());
+    Cesium.Cartesian3.normalize(normal,normal);
+    if(Cesium.Cartesian3.dot(normal,toCenter)<0)Cesium.Cartesian3.negate(normal,normal);
+    const d=-Cesium.Cartesian3.dot(normal,p1);
+    planes.push(new Cesium.ClippingPlane(normal,d));
+  }
+  return planes;
+}
+
+// 应用裁剪
+function applyClipFromLatLngs(latlngs){
+  if(!tileset)return;
+  const positions=leafletLatLngsToCartesian(latlngs);
+  const planes=createClippingPlanesFromPolygon(positions);
+  tileset.clippingPlanes=new Cesium.ClippingPlaneCollection({planes,edgeWidth:1.0,edgeColor:Cesium.Color.YELLOW});
+  viewer.camera.flyTo({destination:leafletLatLngsToRectangle(latlngs),duration:1.2});
+}
+function clearClip(){
+  if(tileset&&tileset.clippingPlanes){tileset.clippingPlanes.removeAll();tileset.clippingPlanes.enabled=false;tileset.clippingPlanes=undefined;viewer.scene.requestRender();}
+}
+
+// 事件绑定
+map.on(L.Draw.Event.CREATED,e=>{
+  if(currentPolygon){drawnItems.removeLayer(currentPolygon);}
+  currentPolygon=e.layer;drawnItems.addLayer(currentPolygon);
+  const latlngs=currentPolygon.getLatLngs()[0];
+  if(document.getElementById('clipOn').checked)applyClipFromLatLngs(latlngs);
+});
+map.on('draw:deleted',()=>{currentPolygon=null;clearClip();});
+
+// 控件
+document.getElementById('btnClear').onclick=()=>{drawnItems.clearLayers();currentPolygon=null;clearClip();};
+document.getElementById('btnHome').onclick=()=>viewer.camera.flyHome(1.2);
+</script>
+</body>
+</html>

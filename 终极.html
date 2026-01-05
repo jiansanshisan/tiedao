@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<title>校园三维模型</title>
+
+<script>window.CESIUM_BASE_URL = './Cesium/';</script>
+<script src="./Cesium/Cesium.js"></script>
+<link href="./Cesium/Widgets/widgets.css" rel="stylesheet">
+
+<style>
+  html,body,#cesium{width:100%;height:100%;margin:0;background:#101014}
+  .ui{position:absolute;left:12px;top:12px;z-index:10;background:rgba(42,42,42,.92);color:#fff;padding:10px 12px;border-radius:12px;font:12px system-ui}
+  .ui .row{margin-top:6px}
+  .btn{cursor:pointer;padding:6px 8px;border-radius:6px;border:1px solid #888;background:#2b2b2b;color:#fff;margin-right:6px}
+  .sel{background:#2b2b2b;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px}
+  .num-input{width:80px;background:#1e1e1e;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px;margin-top:5px}
+  #log{position:absolute;right:10px;bottom:10px;z-index:10;width:460px;max-height:40vh;overflow:auto;background:rgba(0,0,0,.65);color:#0f0;padding:8px;font:12px ui-monospace,Consolas,monospace;border-radius:8px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="cesium"></div>
+
+<div class="ui">
+  <b>我的模型判别器（始终最高细节）</b>
+  <div class="row">
+    <button id="btnFly" class="btn">飞到模型</button>
+    <button id="home" class="btn">回到世界</button>
+    <label style="margin-left:8px;">地形 <input id="ter" type="checkbox"></label>
+    <label style="margin-left:8px;"><input id="clampToGround" type="checkbox"> 模型贴地</label>
+  </div>
+
+  <div class="row">
+    底图：
+    <select id="basemap" class="sel">
+      <option value="solid" selected>纯色（离线）</option>
+      <option value="osm">OpenStreetMap（需联网）</option>
+    </select>
+    <button id="btnTerrainVizOn"  class="btn">地形可视化</button>
+    <button id="btnTerrainVizOff" class="btn">退出可视化</button>
+    <button id="btnFlyMountains" class="btn">去山区对比</button>
+  </div>
+
+  <div class="row">
+    操作模型：
+    <select id="modelSelector" class="sel">
+      <option value="1" selected>模型一 (tiedao)</option>
+      <option value="2">模型二 (yglc)</option>
+      <option value="3">模型三 (ion:3860862)</option>
+    </select>
+  </div>
+
+  <div class="row">
+    <button id="btnHide" class="btn">隐藏模型</button>
+    <button id="btnShow" class="btn">显示模型</button>
+    <button id="btnTint" class="btn">给模型染色</button>
+    <button id="btnClear" class="btn">清除染色</button>
+  </div>
+  <div class="row">
+    <button id="btnBBoxOn" class="btn">包围盒开</button>
+    <button id="btnBBoxOff" class="btn">包围盒关</button>
+  </div>
+  <div class="row">
+    高度微调(m)：<span id="hv">0</span><br>
+    <input id="h" type="range" min="-100" max="100" step="0.5" value="0" style="width:260px; vertical-align: middle;"><br>
+    <input id="h_input" type="number" step="0.5" value="0" class="num-input">
+    <button id="btnSetHeight" class="btn" style="margin-left: 4px;">设置高度</button>
+  </div>
+</div>
+
+<pre id="log">日志：</pre>
+
+<script>
+  // ===== Cesium Ion Access Token =====
+  Cesium.Ion.defaultAccessToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJkMjJhZTExZS01M2RkLTRhZmQtOThiNi0zZDBlNDVjN2FkNmUiLCJpZCI6MzQ3OTY0LCJpYXQiOjE3NTk4MjI1NzB9.NQvdbbTn4pCZJfg8sXj4wIbs3Cn2b65MMlrH1tJPK6c';
+  const ION_TILESET_ASSET_ID = 3860862; // 你的 ion 模型ID
+
+  // ===== 本地 tileset 路径 =====
+  const LOCAL_TILESET_URL_1 = './Productions/Production_2/Scene/Production_2.json';
+  const LOCAL_TILESET_URL_2 = './yglc/Productions/Production_2/Scene/Production_1.json';
+
+  const log=(m)=>{const el=document.getElementById('log');el.textContent+='\n'+m;el.scrollTop=el.scrollHeight;console.log(m);};
+  const SOLID_PIXEL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHpAL7n3h6pQAAAABJRU5ErkJggg==";
+
+  const viewer = new Cesium.Viewer('cesium', {
+    animation:false, timeline:false, baseLayerPicker:false, sceneModePicker:true,
+    imageryProvider: new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }),
+    terrainProvider: new Cesium.EllipsoidTerrainProvider()
+  });
+  viewer.scene.requestRenderMode = true;
+
+  viewer.resolutionScale = Math.min(window.devicePixelRatio, 2);
+  try{
+    if (viewer.scene.postProcessStages?.fxaa) viewer.scene.postProcessStages.fxaa.enabled = false;
+    if (Cesium.FeatureDetection.supportsWebgl2?.() && viewer.scene.msaaSamples !== undefined) {
+      viewer.scene.msaaSamples = 4;
+    }
+    viewer.scene.fog.enabled = false;
+  }catch{}
+
+  // ========== Promise 超时 ==========
+  function withTimeout(promise, ms, timeoutError = new Error('Promise timed out')) {
+    const timeout = new Promise((_, reject) => {
+      const id = setTimeout(() => { clearTimeout(id); reject(timeoutError); }, ms);
+    });
+    return Promise.race([ promise, timeout ]);
+  }
+
+  // ========== 底图 ==========
+  function setSolidBasemap(){
+    viewer.imageryLayers.removeAll();
+    viewer.imageryLayers.addImageryProvider(new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }));
+  }
+  function setOsmBasemap(){
+    viewer.imageryLayers.removeAll();
+    viewer.imageryLayers.addImageryProvider(new Cesium.UrlTemplateImageryProvider({ url:'https://tile.openstreetmap.org/{z}/{x}/{y}.png' }));
+  }
+
+  async function setAerialBasemap(){
+    viewer.imageryLayers.removeAll();
+    try{
+      let provider;
+      if (Cesium.createWorldImagery && Cesium.IonWorldImageryStyle) {
+        // 新 API, 必须 await
+        provider = await Cesium.createWorldImagery({ style: Cesium.IonWorldImageryStyle.AERIAL_WITH_LABELS });
+        log('✅ 航拍底图：IonWorldImagery AERIAL_WITH_LABELS');
+      } else if (Cesium.IonImageryProvider?.fromAssetId) {
+        // 兼容旧版，使用 fromAssetId
+        provider = await Cesium.IonImageryProvider.fromAssetId(2); // assetId 2 = Bing Aerial with Labels
+        log('✅ 航拍底图：Ion asset 2');
+      } else {
+        setOsmBasemap(); // 回退
+        log('⚠️ 无法使用航拍底图，已回退到 OSM');
+        return; // 提前退出
+      }
+      viewer.imageryLayers.addImageryProvider(provider);
+    }catch(e){
+      log('❌ 航拍底图失败：' + (e?.message || e));
+      setOsmBasemap();
+    }
+    viewer.scene.requestRender();
+  }
+
+  document.getElementById('basemap').addEventListener('change', (e)=>{
+    const v = e.target.value;
+    if (v === 'osm') setOsmBasemap(); else setSolidBasemap();
+  });
+
+  // ========== 全球地形 ==========
+  async function loadWorldTerrainProvider() {
+    if (!Cesium.Ion?.defaultAccessToken) throw new Error("未设置 Cesium Ion Access Token");
+    if (typeof Cesium.createWorldTerrain === "function")       { log("✅ 使用 createWorldTerrain() 加载地形。"); return Cesium.createWorldTerrain(); }
+    if (typeof Cesium.createWorldTerrainAsync === "function")  { log("✅ 使用 createWorldTerrainAsync() 加载地形。"); return await Cesium.createWorldTerrainAsync(); }
+    if (Cesium.CesiumTerrainProvider?.fromIonAssetId)          { log("✅ 使用 CesiumTerrainProvider.fromIonAssetId(1)。"); return await Cesium.CesiumTerrainProvider.fromIonAssetId(1); }
+    if (Cesium.IonResource?.fromAssetId && Cesium.CesiumTerrainProvider) {
+      log("⚙️ 回退：IonResource + CesiumTerrainProvider");
+      const terrainUrl = await Cesium.IonResource.fromAssetId(1);
+      return new Cesium.CesiumTerrainProvider({ url: terrainUrl });
+    }
+    throw new Error("当前 Cesium 版本缺少可用的地形加载 API。");
+  }
+
+  async function setTerrain(enabled) {
+    try {
+      if (!enabled) {
+        log('地形已关闭（椭球）。');
+        viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider();
+      } else {
+        log('地形已开启，正在请求全球地形数据...');
+        const provider = await loadWorldTerrainProvider();
+        viewer.terrainProvider = provider;
+      }
+      if (viewer.terrainProvider?.readyPromise) {
+        log('⏳ 等待地形服务就绪...');
+        await withTimeout(viewer.terrainProvider.readyPromise, 12000, new Error('地形服务就绪超时 (12秒)'));
+        log('✅ 地形服务已就绪。');
+      }
+      try { viewer.scene.globe.depthTestAgainstTerrain = true; } catch {}
+      await refreshAllModelHeights();
+      viewer.scene.requestRender();
+    } catch(e){
+      log('❌ 切换地形失败：' + (e?.message || e));
+      document.getElementById('ter').checked = false;
+      viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider();
+      await refreshAllModelHeights();
+      viewer.scene.requestRender();
+    }
+  }
+  document.getElementById('ter').addEventListener('change', (e)=> setTerrain(e.target.checked));
+
+  // ========== 三个模型 ==========
+  let tileset1 = null, tileset2 = null, tileset3 = null, activeTileset = null;
+
+  function alwaysMaxDetail(ts){
+    if (!ts) return;
+    ts.maximumScreenSpaceError = 0.8;
+    ts.dynamicScreenSpaceError = false;
+    ts.skipLevelOfDetail = false;
+    ts.immediatelyLoadDesiredLevelOfDetail = true;
+    ts.loadSiblings = false;
+    ts.preferLeaves = true;
+    ts.preloadFlightDestinations = true;
+    if (viewer.scene.globe) { try { viewer.scene.globe.maximumScreenSpaceError = 1.0; } catch {} }
+    viewer.scene.requestRender();
+  }
+
+  async function loadTilesetFromUrl(url, logName) {
+    try {
+      log(`尝试加载 ${logName}: ${url}`);
+      const ts = await Cesium.Cesium3DTileset.fromUrl(url);
+      viewer.scene.primitives.add(ts);
+      await ts.readyPromise;
+      ts.logName = logName;
+      log(`✅ ${logName} 加载成功`);
+      alwaysMaxDetail(ts);
+      return ts;
+    } catch (e) { log(`❌ ${logName} 加载失败：${e?.message || e}`); return null; }
+  }
+
+  async function loadTilesetFromIon(assetId, logName) {
+    try {
+      log(`尝试加载 ${logName}: ion asset ${assetId}`);
+      let ts = null;
+      if (Cesium.Cesium3DTileset?.fromIonAssetId) {
+        ts = await Cesium.Cesium3DTileset.fromIonAssetId(assetId);      // 你给的写法
+      } else {
+        const res = await Cesium.IonResource.fromAssetId(assetId);      // 兼容旧版
+        ts = await Cesium.Cesium3DTileset.fromUrl(res);
+      }
+      viewer.scene.primitives.add(ts);
+      await ts.readyPromise;
+      ts.logName = logName;
+      log(`✅ ${logName} 加载成功`);
+      alwaysMaxDetail(ts);
+      return ts;
+    } catch (e) {
+      log(`❌ ${logName} 加载失败：` + (e?.message || e));
+      if ((e?.message||'').match(/unauthorized|token|401|403/i)) log('👉 请检查 Ion Token/资产共享权限。');
+      return null;
+    }
+  }
+
+  // --- 高度/贴地 ---
+  async function getTerrainHeight(carto) {
+    try {
+      if (!viewer.terrainProvider || !viewer.terrainProvider.ready) return undefined;
+      const updated = await Cesium.sampleTerrainMostDetailed(viewer.terrainProvider, [carto]);
+      if (updated && updated[0] && typeof updated[0].height === 'number') return updated[0].height;
+      return undefined;
+    } catch (e) { log('❌ 获取地形高度失败: ' + (e?.message || e)); return undefined; }
+  }
+
+  async function updateSingleModelHeight(tileset, userOffset) {
+    if (!tileset) return;
+    const clampCheckbox = document.getElementById('clampToGround');
+    if (!tileset.originalMatrix) {
+      tileset.originalMatrix = tileset.modelMatrix.clone();
+      if (tileset.boundingSphere) tileset.originalCenter = tileset.boundingSphere.center.clone();
+    }
+    const centerCartesian = tileset.originalCenter;
+    if (!centerCartesian) { log(`⚠️ 模型 [${tileset.logName}] 缺少有效中心点。`); return; }
+    const centerCarto = Cesium.Cartographic.fromCartesian(centerCartesian);
+    const originalHeight = centerCarto.height;
+    let baseOffset = 0;
+    if (clampCheckbox.checked && !(viewer.terrainProvider instanceof Cesium.EllipsoidTerrainProvider)) {
+      const terrainHeight = await getTerrainHeight(centerCarto);
+      if (terrainHeight !== undefined) baseOffset = terrainHeight - originalHeight;
+    }
+    const finalOffset = baseOffset + (userOffset || 0);
+    const p0 = Cesium.Cartesian3.fromRadians(centerCarto.longitude, centerCarto.latitude, 0);
+    const p1 = Cesium.Cartesian3.fromRadians(centerCarto.longitude, centerCarto.latitude, finalOffset);
+    const translation = Cesium.Matrix4.fromTranslation(Cesium.Cartesian3.subtract(p1, p0, new Cesium.Cartesian3()));
+    tileset.modelMatrix = Cesium.Matrix4.multiply(tileset.originalMatrix, translation, new Cesium.Matrix4());
+  }
+
+  async function refreshAllModelHeights() {
+    for (const ts of [tileset1, tileset2, tileset3]) {
+      if (!ts) continue;
+      let userOffset = ts.currentUserOffset || 0;
+      if (ts === activeTileset) userOffset = Number(document.getElementById('h').value) || 0;
+      await updateSingleModelHeight(ts, userOffset);
+    }
+    viewer.scene.requestRender();
+  }
+
+  async function updateActiveModelHeight(newHeightValue) {
+    const height = Number(newHeightValue);
+    if (isNaN(height) || !activeTileset) return;
+    document.getElementById('hv').textContent = height.toFixed(1);
+    document.getElementById('h').value = height;
+    document.getElementById('h_input').value = height;
+    activeTileset.currentUserOffset = height;
+    await updateSingleModelHeight(activeTileset, height);
+    viewer.scene.requestRender();
+  }
+
+  // ========== 地形可视化模式 [已移除光照功能] ==========
+  let terrainVizState = {
+    enabled: false,
+    prevBasemapValue: 'solid',
+    prevClockShouldAnimate: false,
+    prevClockMultiplier: 1,
+    prevModelsVisibility: { t1:true, t2:true, t3:true }
+  };
+
+  function setAllModelsVisible(v){
+    if (tileset1) tileset1.show = v;
+    if (tileset2) tileset2.show = v;
+    if (tileset3) tileset3.show = v;
+    viewer.scene.requestRender();
+  }
+
+  async function enterTerrainViz(){
+    if (terrainVizState.enabled) return;
+    terrainVizState.enabled = true;
+
+    // 记录旧状态
+    terrainVizState.prevBasemapValue = document.getElementById('basemap').value;
+    terrainVizState.prevClockShouldAnimate = viewer.clock.shouldAnimate;
+    terrainVizState.prevClockMultiplier = viewer.clock.multiplier;
+    terrainVizState.prevModelsVisibility = {
+      t1: tileset1 ? tileset1.show : false,
+      t2: tileset2 ? tileset2.show : false,
+      t3: tileset3 ? tileset3.show : false,
+    };
+
+    // 切航拍底图 + 加速时间 + 隐藏模型
+    await setAerialBasemap();
+    viewer.clock.shouldAnimate = true;
+    viewer.clock.multiplier = 1800;
+    setAllModelsVisible(false);
+
+    log('🗻 已进入「地形可视化」模式：航拍底图 + 隐藏模型 + 加速时间');
+  }
+
+  function exitTerrainViz(){
+    if (!terrainVizState.enabled) return;
+    terrainVizState.enabled = false;
+
+    // 恢复底图
+    const sel = document.getElementById('basemap');
+    sel.value = terrainVizState.prevBasemapValue;
+    if (sel.value === 'osm') setOsmBasemap(); else setSolidBasemap();
+
+    // 恢复时间
+    viewer.clock.shouldAnimate = terrainVizState.prevClockShouldAnimate;
+    viewer.clock.multiplier = terrainVizState.prevClockMultiplier;
+
+    // 恢复模型显示
+    if (tileset1) tileset1.show = terrainVizState.prevModelsVisibility.t1;
+    if (tileset2) tileset2.show = terrainVizState.prevModelsVisibility.t2;
+    if (tileset3) tileset3.show = terrainVizState.prevModelsVisibility.t3;
+
+    viewer.scene.requestRender();
+    log('↩️ 已退出「地形可视化」模式，恢复原设置');
+  }
+
+  document.getElementById('btnTerrainVizOn').onclick  = enterTerrainViz;
+  document.getElementById('btnTerrainVizOff').onclick = exitTerrainViz;
+
+  // ========== 去山区对比 ==========
+  document.getElementById('btnFlyMountains').onclick = () => {
+    // 张家界附近（山地明显）
+    viewer.camera.flyTo({
+      destination: Cesium.Cartesian3.fromDegrees(110.479, 29.328, 5500),
+      orientation: { pitch: Cesium.Math.toRadians(-35) }
+    });
+  };
+
+  // ====== 启动 ======
+  ;(async function(){
+    // 瓦片加载监控
+    let hasLoggedLoadingStart = false;
+    viewer.scene.globe.tileLoadProgressEvent.addEventListener(function(queueLength) {
+      if (queueLength > 0 && !hasLoggedLoadingStart) { log(`⏳ 开始加载瓦片... (队列长度: ${queueLength})`); hasLoggedLoadingStart = true; }
+      else if (queueLength === 0 && hasLoggedLoadingStart) { log(`✅ 瓦片加载完成。`); hasLoggedLoadingStart = false; }
+    });
+
+    if (window.location.protocol === 'file:') {
+      log('‼️ 你正通过 file:// 运行，在线资源会被拦截；请用本地 Web 服务器（你已在用 Live Server ✅）。');
+    }
+
+    // 并行加载：两个本地 + 一个 ion
+    const [ts1, ts2, ts3] = await Promise.all([
+      loadTilesetFromUrl(LOCAL_TILESET_URL_1, '模型一'),
+      loadTilesetFromUrl(LOCAL_TILESET_URL_2, '模型二'),
+      loadTilesetFromIon(ION_TILESET_ASSET_ID, '模型三(ion:3860862)')
+    ]);
+    tileset1 = ts1; tileset2 = ts2; tileset3 = ts3;
+
+    if (!tileset1 && !tileset2 && !tileset3) { alert('所有模型都加载失败了！'); return; }
+
+    await refreshAllModelHeights();
+    activeTileset = tileset1 || tileset2 || tileset3;
+
+    // 模型选择
+    document.getElementById('modelSelector').addEventListener('change', (e) => {
+      activeTileset = (e.target.value==='1') ? tileset1 : (e.target.value==='2' ? tileset2 : tileset3);
+      log(`已切换到操作 [${e.target.value==='1'?'模型一':e.target.value==='2'?'模型二':'模型三(ion)'}]`);
+      const userOffset = activeTileset?.currentUserOffset ?? 0;
+      updateActiveModelHeight(userOffset);
+    });
+
+    // 按钮事件
+    document.getElementById('btnFly').onclick  = () => { if (activeTileset) viewer.flyTo(activeTileset).catch(()=> viewer.zoomTo(activeTileset)); };
+    document.getElementById('home').onclick    = () => viewer.camera.flyHome(1.2);
+    document.getElementById('btnHide').onclick = () => { if (activeTileset) activeTileset.show = false; viewer.scene.requestRender(); };
+    document.getElementById('btnShow').onclick = () => { if (activeTileset) activeTileset.show = true;  viewer.scene.requestRender(); };
+    document.getElementById('btnTint').onclick = () => { if (activeTileset) activeTileset.style = new Cesium.Cesium3DTileStyle({ color:"color('orange',0.6)" }); viewer.scene.requestRender(); };
+    document.getElementById('btnClear').onclick= () => { if (activeTileset) activeTileset.style = undefined; viewer.scene.requestRender(); };
+    document.getElementById('btnBBoxOn').onclick  = () => { if (activeTileset) activeTileset.debugShowBoundingVolume = true;  viewer.scene.requestRender(); };
+    document.getElementById('btnBBoxOff').onclick = () => { if (activeTileset) activeTileset.debugShowBoundingVolume = false; viewer.scene.requestRender(); };
+    document.getElementById('clampToGround').onchange = refreshAllModelHeights;
+    document.getElementById('h').oninput = (e) => updateActiveModelHeight(e.target.value);
+    document.getElementById('btnSetHeight').onclick = () => updateActiveModelHeight(document.getElementById('h_input').value);
+
+    // 点击拾取坐标
+    log('功能已启用：点击场景可获取经纬度与高度');
+    const handler = new Cesium.ScreenSpaceEventHandler(viewer.scene.canvas);
+    handler.setInputAction(function(click) {
+      const pickedPosition = viewer.scene.pickPosition(click.position);
+      if (Cesium.defined(pickedPosition)) {
+        const carto = Cesium.Cartographic.fromCartesian(pickedPosition);
+        const lon = Cesium.Math.toDegrees(carto.longitude).toFixed(7);
+        const lat = Cesium.Math.toDegrees(carto.latitude).toFixed(7);
+        const hgt = carto.height.toFixed(2);
+        log(`📍 点击: 经度 ${lon}°, 纬度 ${lat}°, 高度 ${hgt} m`);
+      } else { log('点击位置无法拾取三维坐标（可能点到了天空）'); }
+    }, Cesium.ScreenSpaceEventType.LEFT_CLICK);
+
+    // 初始飞行
+    const allTilesets = [tileset1, tileset2, tileset3].filter(Boolean);
+    if (allTilesets.length) viewer.flyTo(allTilesets);
+  })();
+
+  // 错误兜底
+  window.addEventListener('error', e=> log('❌ JS错误：'+e.message));
+  window.addEventListener('unhandledrejection', e=> log('❌ Promise：'+(e.reason?.message || e.reason)));
+</script>
+</body>
+</html>
+

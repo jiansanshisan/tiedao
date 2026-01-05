@@ -1,0 +1,162 @@
+# ===============================
+# 无人机航拍项目 - Git忽略文件配置
+# ===============================
+
+# ---- 操作系统文件 ----
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+.directory
+
+# ---- IDE/编辑器 ----
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# ---- 项目配置文件（包含敏感信息）----
+*.ccm
+*.ccm.bak
+
+# ContextCapture 整个项目目录
+Project files/
+yglc/
+
+# 测试脚本
+测试ip.py
+
+# ---- 大型原始数据文件 ----
+# ContextCapture 项目文件
+Project files/*/Production/*.production
+Project files/*/Production/*.xml
+Project files/*/Production/*.pscache
+
+# 原始照片（太大，不建议提交）
+*.jpg
+*.jpeg
+*.png
+!docs/images/*.png
+!docs/images/*.jpg
+!docs/images/*.gif
+!docs/images/*.svg
+
+# 原始航拍数据
+raw_photos/
+original_images/
+RAW/
+
+# ---- 三维模型文件（部分保留）----
+# 保留优化后的3D Tiles，忽略中间格式
+*.osgb
+*.obj
+*.mtl
+*.fbx
+*.dae
+*.gltf
+*.glb
+
+# 点云数据（太大）
+*.las
+*.laz
+*.ply
+*.xyz
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---- Node.js ----
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+# ---- 日志和临时文件 ----
+*.log
+logs/
+*.tmp
+*.temp
+*.cache
+
+# ---- 测试和覆盖率 ----
+coverage/
+.coverage
+.pytest_cache/
+htmlcov/
+
+# ---- 打包文件 ----
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# ---- 其他 ----
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.cert
+
+# Claude Code 配置
+.claude/
+
+# 保留重要文件，不要忽略
+!README.md
+!LICENSE
+!CONTRIBUTING.md
+!.gitignore

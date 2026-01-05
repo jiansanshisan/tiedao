@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="utf-8" />
+<title>校园三维模型查看器（本地 + Ion）</title>
+
+<script>window.CESIUM_BASE_URL = './Cesium/';</script>
+<script src="./Cesium/Cesium.js"></script>
+<link href="./Cesium/Widgets/widgets.css" rel="stylesheet">
+
+<style>
+  html,body,#cesium{width:100%;height:100%;margin:0;background:#101014}
+  .ui{position:absolute;left:12px;top:12px;z-index:10;background:rgba(42,42,42,.92);color:#fff;padding:10px 12px;border-radius:12px;font:12px system-ui}
+  .ui .row{margin-top:8px}
+  .btn{cursor:pointer;padding:6px 8px;border-radius:6px;border:1px solid #888;background:#2b2b2b;color:#fff;margin-right:6px; vertical-align: middle;}
+  .sel{background:#2b2b2b;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px; vertical-align: middle;}
+  .num-input{width:80px;background:#1e1e1e;color:#fff;border:1px solid #666;border-radius:6px;padding:4px 6px;margin-top:5px}
+  #log{position:absolute;right:10px;bottom:10px;z-index:10;width:460px;max-height:40vh;overflow:auto;background:rgba(0,0,0,.65);color:#0f0;padding:8px;font:12px ui-monospace,Consolas,monospace;border-radius:8px;white-space:pre-wrap}
+</style>
+</head>
+<body>
+<div id="cesium"></div>
+
+<div class="ui">
+  <b>校园三维模型查看器</b>
+  <div class="row">
+    <button id="btnFly" class="btn">飞到模型</button>
+    <button id="home" class="btn">回到世界</button>
+    <label style="margin-left:8px;"><input id="ter" type="checkbox"> 地形</label>
+    <label style="margin-left:8px;"><input id="clampToGround" type="checkbox"> 模型贴地</label>
+  </div>
+  <div class="row">
+    底图：
+    <select id="basemap" class="sel">
+      <option value="solid" selected>纯色（离线）</option>
+      <option value="osm">OpenStreetMap</option>
+    </select>
+  </div>
+   <div class="row">
+    加载来源：
+    <select id="source" class="sel">
+      <option value="local" selected>本地 Tiles</option>
+      <option value="ion">Cesium Ion</option>
+    </select>
+     <button id="reload" class="btn" style="margin-left: 6px;">重新加载</button>
+  </div>
+  <div class="row">
+    <button id="btnHide" class="btn">隐藏</button>
+    <button id="btnShow" class="btn">显示</button>
+    <button id="btnTint" class="btn">染色</button>
+    <button id="btnClear" class="btn">清除</button>
+    <button id="btnBBoxOn" class="btn">包围盒开</button>
+    <button id="btnBBoxOff" class="btn">包围盒关</button>
+  </div>
+  <div class="row">
+    高度微调(m)：<span id="hv">0</span><br>
+    <input id="h" type="range" min="-100" max="100" step="0.5" value="0" style="width:260px; vertical-align: middle;"><br>
+    <input id="h_input" type="number" step="0.5" value="0" class="num-input">
+    <button id="btnSetHeight" class="btn" style="margin-left: 4px;">设置</button>
+  </div>
+</div>
+
+<pre id="log">日志：</pre>
+
+<script>
+  // =================== 配置区 ===================
+  const LOCAL_TILESET_URL = './Productions/Production_2/Scene/Production_2.json';
+  
+  // 【重要】已更新为您自己的 Asset ID。
+  // 请确保您的 Cesium ion 账户中存在此资产，并且 Token 有权访问它。
+  const ION_ASSET_ID = 3860862; 
+
+  // 请确保此 Token 是您自己的，并且有 "assets:read" 权限。
+  Cesium.Ion.defaultAccessToken = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqdGkiOiJkMjJhZTExZS01M2RkLTRhZmQtOThiNi0zZDBlNDVjN2FkNmUiLCJpZCI6MzQ3OTY0LCJpYXQiOjE3NTk4MjI1NzB9.NQvdbbTn4pCZJfg8sXj4wIbs3Cn2b65MMlrH1tJPK6c';
+  // =============================================
+
+  const log=(m)=>{const el=document.getElementById('log');el.textContent+='\n'+m;el.scrollTop=el.scrollHeight;console.log(m);};
+  const SOLID_PIXEL = "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8/5+hHgAHpAL7n3h6pQAAAABJRU5ErkJggg==";
+
+  const viewer = new Cesium.Viewer('cesium', {
+    animation:false, timeline:false, baseLayerPicker:false, sceneModePicker:true,
+    imageryProvider: new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }),
+    terrainProvider: new Cesium.EllipsoidTerrainProvider()
+  });
+  viewer.scene.requestRenderMode = true;
+  viewer.resolutionScale = Math.min(window.devicePixelRatio, 2);
+  try{
+    if(viewer.scene.postProcessStages?.fxaa) viewer.scene.postProcessStages.fxaa.enabled = false;
+    if(Cesium.FeatureDetection.supportsWebgl2?.() && viewer.scene.msaaSamples !== undefined) viewer.scene.msaaSamples = 4;
+    viewer.scene.fog.enabled = false;
+  }catch{}
+
+  let tileset = null;
+
+  function withTimeout(promise, ms, timeoutError = new Error('Promise timed out')) {
+    const timeout = new Promise((_, reject) => {
+        const id = setTimeout(() => { clearTimeout(id); reject(timeoutError); }, ms);
+    });
+    return Promise.race([promise, timeout]);
+  }
+
+  async function setTerrain(enabled) {
+    try {
+      if (!enabled) {
+        log('地形已关闭，切换为 WGS84 椭球体。');
+        viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider();
+      } else {
+        log('地形已开启，正在请求全球地形数据...');
+        if (Cesium.createWorldTerrainAsync) {
+          log('✅ 使用 createWorldTerrainAsync() 异步加载地形。');
+          viewer.terrainProvider = await Cesium.createWorldTerrainAsync();
+        } else if (Cesium.createWorldTerrain) {
+          log('✅ 使用 createWorldTerrain() 同步加载地形。');
+          viewer.terrainProvider = Cesium.createWorldTerrain();
+        } else { throw new Error("当前 Cesium 版本无法加载 Ion 地形。"); }
+      }
+      if (viewer.terrainProvider.readyPromise) {
+        log('⏳ 等待地形服务就绪...');
+        await withTimeout(viewer.terrainProvider.readyPromise, 10000, new Error('地形服务就绪超时 (10秒)'));
+        log('✅ 地形服务已就绪。');
+      }
+      await refreshModelHeight();
+    } catch(e){
+      log('❌ 切换地形失败：' + (e?.message || e));
+      if (e?.statusCode === 401) {
+        log('‼️ 错误 401 (Unauthorized): Cesium Ion Access Token 无效或没有权限。请检查配置区的 Token。');
+      }
+      document.getElementById('ter').checked = false;
+      viewer.terrainProvider = new Cesium.EllipsoidTerrainProvider();
+      await refreshModelHeight();
+    }
+  }
+
+  function alwaysMaxDetail(ts){
+    if (!ts) return;
+    ts.maximumScreenSpaceError = 0.8;
+    ts.dynamicScreenSpaceError = false;
+    ts.skipLevelOfDetail = false;
+    ts.immediatelyLoadDesiredLevelOfDetail = true;
+    ts.loadSiblings = false;
+    ts.preferLeaves = true;
+  }
+  
+  function clearTileset() {
+    if (tileset) {
+        viewer.scene.primitives.remove(tileset);
+        tileset = null;
+    }
+  }
+
+  async function loadTileset() {
+      clearTileset();
+      const source = document.getElementById('source').value;
+      
+      try {
+          let newTileset;
+          if (source === 'local') {
+              log(`尝试加载本地: ${LOCAL_TILESET_URL}`);
+              newTileset = await Cesium.Cesium3DTileset.fromUrl(LOCAL_TILESET_URL);
+          } else {
+              log(`尝试加载 Ion 资产: ${ION_ASSET_ID}`);
+              newTileset = await Cesium.Cesium3DTileset.fromIonAssetId(ION_ASSET_ID);
+          }
+          tileset = viewer.scene.primitives.add(newTileset);
+          await tileset.readyPromise;
+          log(`✅ 模型加载成功 (来源: ${source})`);
+          
+          alwaysMaxDetail(tileset);
+          await refreshModelHeight();
+          viewer.flyTo(tileset);
+
+      } catch (e) {
+          log(`❌ 加载失败: ${e?.message || e}`);
+          // 优化：针对不同错误代码给出更具体的提示
+          if (e?.statusCode === 401) {
+              log('‼️ 错误 401 (Unauthorized): Cesium Ion Access Token 无效或没有权限访问该资产。请检查配置区的 Token。');
+          } else if (e?.statusCode === 404) {
+              log('‼️ 错误 404 (Not Found): 未找到指定的 Ion 资产 ID。请确认您配置的 ION_ASSET_ID 是否正确。');
+          } else {
+              log('‼️ 请检查模型路径/ID、网络连接以及浏览器控制台以获取详细错误信息。');
+          }
+      }
+  }
+  
+  async function getTerrainHeight(cartographicPosition) {
+    try {
+      if (!viewer.terrainProvider || !viewer.terrainProvider.ready || viewer.terrainProvider instanceof Cesium.EllipsoidTerrainProvider) return undefined;
+      const positions = [cartographicPosition];
+      const updatedPositions = await Cesium.sampleTerrainMostDetailed(viewer.terrainProvider, positions);
+      if (updatedPositions?.[0]?.height !== undefined) return updatedPositions[0].height;
+      return undefined;
+    } catch (e) {
+      log('❌ 获取地形高度时出错: ' + (e?.message || e));
+      return undefined;
+    }
+  }
+
+  async function updateModelHeight(userOffset) {
+    if (!tileset) return;
+    const clampCheckbox = document.getElementById('clampToGround');
+    if (!tileset.originalMatrix) {
+      tileset.originalMatrix = tileset.modelMatrix.clone();
+      if (tileset.boundingSphere) tileset.originalCenter = tileset.boundingSphere.center.clone();
+    }
+    const modelCenterCartesian = tileset.originalCenter;
+    if (!modelCenterCartesian) return log(`⚠️ 模型缺少有效的 boundingSphere 中心点。`);
+    
+    const originalCenterCarto = Cesium.Cartographic.fromCartesian(modelCenterCartesian);
+    if (!originalCenterCarto) return log(`⚠️ 无法计算模型的中心地理坐标。`);
+
+    const originalHeight = originalCenterCarto.height;
+    let baseHeightOffset = 0;
+
+    if (clampCheckbox.checked) {
+      const terrainHeight = await getTerrainHeight(originalCenterCarto);
+      if (terrainHeight !== undefined) baseHeightOffset = terrainHeight - originalHeight;
+    }
+    
+    const finalTotalOffset = baseHeightOffset + userOffset;
+    const p0 = Cesium.Cartesian3.fromRadians(originalCenterCarto.longitude, originalCenterCarto.latitude, 0);
+    const p1 = Cesium.Cartesian3.fromRadians(originalCenterCarto.longitude, originalCenterCarto.latitude, finalTotalOffset);
+    const translationMatrix = Cesium.Matrix4.fromTranslation(Cesium.Cartesian3.subtract(p1, p0, new Cesium.Cartesian3()));
+    tileset.modelMatrix = Cesium.Matrix4.multiply(tileset.originalMatrix, translationMatrix, new Cesium.Matrix4());
+    viewer.scene.requestRender();
+  }
+  
+  async function refreshModelHeight() {
+      const userOffset = Number(document.getElementById('h').value) || 0;
+      await updateModelHeight(userOffset);
+  }
+
+  function handleHeightInputChange(newHeightValue) {
+      const height = Number(newHeightValue);
+      if (isNaN(height)) return;
+      document.getElementById('hv').textContent = height.toFixed(1);
+      document.getElementById('h').value = height;
+      document.getElementById('h_input').value = height;
+      updateModelHeight(height);
+  }
+
+  ;(async function main(){
+    if (window.location.protocol === 'file:') {
+      log('‼️ 重要提示：请使用本地 Web 服务器 (如 VS Code Live Server) 运行此页面以确保所有功能正常。');
+    }
+    
+    // --- 事件绑定 ---
+    document.getElementById('basemap').addEventListener('change', (e)=>{
+      viewer.imageryLayers.removeAll();
+      if (e.target.value === 'osm') {
+        viewer.imageryLayers.addImageryProvider(new Cesium.OpenStreetMapImageryProvider());
+      } else {
+        viewer.imageryLayers.addImageryProvider(new Cesium.SingleTileImageryProvider({ url: SOLID_PIXEL }));
+      }
+    });
+
+    document.getElementById('ter').onchange = (e)=> setTerrain(e.target.checked);
+    document.getElementById('reload').onclick = loadTileset;
+    document.getElementById('btnFly').onclick = () => { if (tileset) viewer.flyTo(tileset); };
+    document.getElementById('home').onclick = () => viewer.camera.flyHome(1.2);
+    document.getElementById('btnHide').onclick  = () => { if (tileset) tileset.show = false; };
+    document.getElementById('btnShow').onclick  = () => { if (tileset) tileset.show = true; };
+    document.getElementById('btnTint').onclick  = () => { if (tileset) tileset.style = new Cesium.Cesium3DTileStyle({ color:"color('orange',0.6)" }); };
+    document.getElementById('btnClear').onclick = () => { if (tileset) tileset.style = undefined; };
+    document.getElementById('btnBBoxOn').onclick = () => { if (tileset) tileset.debugShowBoundingVolume = true; };
+    document.getElementById('btnBBoxOff').onclick= () => { if (tileset) tileset.debugShowBoundingVolume = false; };
+    document.getElementById('clampToGround').onchange = refreshModelHeight;
+    document.getElementById('h').oninput = (e) => handleHeightInputChange(e.target.value);
+    document.getElementById('btnSetHeight').onclick = () => handleHeightInputChange(document.getElementById('h_input').value);
+    
+    // 初始加载
+    await loadTileset();
+  })();
+
+  window.addEventListener('error', e=> log('❌ JS错误：'+e.message));
+  window.addEventListener('unhandledrejection', e=> log('❌ Promise：'+(e.reason?.message || e.reason)));
+</script>
+</body>
+</html>
+
