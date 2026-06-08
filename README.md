@@ -11,8 +11,8 @@
 ## 📸 项目截图
 
 <!-- 在这里放3-5张高质量的截图 -->
-![截图1](docs/images/screenshot1.jpg)
-![截图2](docs/images/screenshot2.jpg)
+![截图1](docs/images/screenshot1.png)
+![截图2](docs/images/screenshot2.png)
 
 ---
 
